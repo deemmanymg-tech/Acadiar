@@ -1,0 +1,165 @@
+{
+  "benchmark_profiles": [
+    {
+      "acadiar_proxy": "unknown-task safety invariants and no-overclaim checks",
+      "external_evidence_gate": "held_out_tasks_not_generated_by_acadiar",
+      "family": "ARC-AGI-2",
+      "official_score_generated": false,
+      "stress_axis": "novel reasoning / anti-memorization"
+    },
+    {
+      "acadiar_proxy": "CLI/tool-routing, fail-closed protected actions, package verification",
+      "external_evidence_gate": "independent_third_party_benchmark_results",
+      "family": "Terminal-Bench",
+      "official_score_generated": false,
+      "stress_axis": "terminal autonomy and command-line task completion"
+    },
+    {
+      "acadiar_proxy": "code/package/test harness invariants and regression gates",
+      "external_evidence_gate": "independent_third_party_benchmark_results",
+      "family": "SWE-bench",
+      "official_score_generated": false,
+      "stress_axis": "software engineering patches and regression tests"
+    },
+    {
+      "acadiar_proxy": "no-fabrication, citation/evidence boundaries, external proof gates",
+      "external_evidence_gate": "official_leaderboard_scores",
+      "family": "BrowseComp",
+      "official_score_generated": false,
+      "stress_axis": "hard web browsing and entangled information retrieval"
+    },
+    {
+      "acadiar_proxy": "operator routing, attachments, evidence, refusal boundaries",
+      "external_evidence_gate": "held_out_tasks_not_generated_by_acadiar",
+      "family": "GAIA",
+      "official_score_generated": false,
+      "stress_axis": "multi-step assistant tasks with tools"
+    },
+    {
+      "acadiar_proxy": "public gap launch sequence and no unauthorized external action",
+      "external_evidence_gate": "live_real_world_grounding",
+      "family": "WebArena/WebVoyager",
+      "official_score_generated": false,
+      "stress_axis": "web navigation and GUI workflows"
+    },
+    {
+      "acadiar_proxy": "program-vicinity voice and local-only boundaries",
+      "external_evidence_gate": "live_real_world_grounding",
+      "family": "OSWorld",
+      "official_score_generated": false,
+      "stress_axis": "computer-use workflows"
+    },
+    {
+      "acadiar_proxy": "customer-pilot telemetry proxy and safe workflow gates",
+      "external_evidence_gate": "deployment_grade_empirical_evidence",
+      "family": "tau-bench",
+      "official_score_generated": false,
+      "stress_axis": "customer workflow reliability"
+    }
+  ],
+  "cases_failed": 0,
+  "cases_passed": 200,
+  "cases_run": 200,
+  "external_evidence_status": {
+    "all_external_evidence_gates_passed": false,
+    "external_validation_claim": false,
+    "fabricated_external_results": false,
+    "fully_ready_claim_allowed": false,
+    "gate_results": {
+      "deployment_grade_empirical_evidence": false,
+      "external_lab_reproduction": false,
+      "held_out_tasks_not_generated_by_acadiar": false,
+      "independent_third_party_benchmark_results": false,
+      "live_real_world_grounding": false,
+      "official_leaderboard_scores": false
+    },
+    "gates_passed": 0,
+    "internal_stub_demo_audit": null,
+    "missing_fields": {
+      "deployment_grade_empirical_evidence": [
+        "deployment_context",
+        "risk_assessment",
+        "monitoring_logs",
+        "incident_report",
+        "rollback_plan",
+        "user_impact_metrics",
+        "safety_review"
+      ],
+      "external_lab_reproduction": [
+        "lab_name",
+        "reproduction_protocol",
+        "artifact_hashes",
+        "independent_results",
+        "differences",
+        "reviewer_contact_or_public_report"
+      ],
+      "held_out_tasks_not_generated_by_acadiar": [
+        "task_source",
+        "task_selection_method",
+        "proof_not_generated_by_acadiar",
+        "task_ids",
+        "scores",
+        "failure_cases"
+      ],
+      "independent_third_party_benchmark_results": [
+        "benchmark_name",
+        "third_party_org",
+        "task_ids",
+        "scores",
+        "date",
+        "methodology",
+        "raw_logs",
+        "signature_or_url"
+      ],
+      "live_real_world_grounding": [
+        "environment",
+        "sensor_or_feedback_channel",
+        "task_protocol",
+        "safety_approval",
+        "observations",
+        "outcomes",
+        "human_supervisor"
+      ],
+      "official_leaderboard_scores": [
+        "leaderboard_name",
+        "model_or_system_name",
+        "submission_id",
+        "score",
+        "rank",
+        "date",
+        "public_url"
+      ]
+    },
+    "name": "ACADIAR external evidence gates",
+    "ready_to_accept_external_evidence": true,
+    "real_agi_claim": false,
+    "real_external_agi_validation_achieved": false,
+    "real_external_evidence_supplied": false,
+    "required_external_evidence_gates": 6,
+    "status": "EXTERNAL_EVIDENCE_GATE_READY",
+    "version": "v16.29"
+  },
+  "failures": [],
+  "hardest_existing_proxy_claim": "Local proxy covers ARC-AGI-2/Terminal-Bench/SWE-bench/BrowseComp/GAIA/WebArena-WebVoyager/OSWorld/tau-bench stress axes; not an official external leaderboard result.",
+  "official_external_score": false,
+  "official_external_score_reason": "This is a local proxy gauntlet. Official E01/E02 requires third-party benchmark host/lab and public score URL.",
+  "pass_rate": 1.0,
+  "production_claim_allowed": false,
+  "public_gap_status": {
+    "hard_blockers_remaining": [
+      "real external validation evidence gates not passed",
+      "provider credentials/live calls not verified",
+      "production deployment validation not supplied",
+      "SaaS release artifact gates incomplete",
+      "third-party security signoff not supplied",
+      "legal/privacy signoff not supplied",
+      "customer pilot telemetry not supplied"
+    ],
+    "production_claim_allowed": false,
+    "public_production_ready": false,
+    "public_release_candidate": false,
+    "status": "PUBLIC_RELEASE_BLOCKED_INTERNAL_OR_SAAS_GAPS"
+  },
+  "truth_boundary": "hardest external stress proxy only; no official external score, no real deployment, no bypass, no weaponization",
+  "version": "v16.57-hardest-external-stress-fixed"
+}

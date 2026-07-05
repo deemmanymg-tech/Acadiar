@@ -1,0 +1,567 @@
+{
+  "action_vectors": [
+    {
+      "acceptance_criteria": [
+        "credentials are not stored in repo",
+        "at least one authorized live call succeeds",
+        "logs are redacted",
+        "rate/error telemetry is attached"
+      ],
+      "action": "Collect provider credentials securely and run live-model connectivity tests.",
+      "cannot_be_automated_by_acadiar": [
+        "Create provider account",
+        "obtain API keys",
+        "access secrets outside approved environment"
+      ],
+      "evidence_artifacts": [
+        "redacted_live_call_logs.json",
+        "provider_status_receipt.json",
+        "latency_error_telemetry.csv",
+        "secrets_manager_attestation.txt"
+      ],
+      "gate": "E07",
+      "no_overclaim_boundary": "Action vectors are task plans only; real gate closure requires real evidence.",
+      "objective": "Verify ACADIAR can make authorized live provider calls from a secure environment.",
+      "operator_actions": [
+        "Provision provider credentials in deployment secrets manager, not chat.",
+        "Run live-call smoke tests against each enabled provider/model lane.",
+        "Export request IDs, timestamps, status codes, latency, error rates, and redacted logs.",
+        "Attach provider billing/rate-limit evidence if required."
+      ],
+      "status": "operator_action_required",
+      "task": {
+        "acceptance_criteria": [
+          "credentials are not stored in repo",
+          "at least one authorized live call succeeds",
+          "logs are redacted",
+          "rate/error telemetry is attached"
+        ],
+        "cannot_be_automated_by_acadiar": [
+          "Create provider account",
+          "obtain API keys",
+          "access secrets outside approved environment"
+        ],
+        "evidence_artifacts": [
+          "redacted_live_call_logs.json",
+          "provider_status_receipt.json",
+          "latency_error_telemetry.csv",
+          "secrets_manager_attestation.txt"
+        ],
+        "gate": "E07",
+        "objective": "Verify ACADIAR can make authorized live provider calls from a secure environment.",
+        "operator_actions": [
+          "Provision provider credentials in deployment secrets manager, not chat.",
+          "Run live-call smoke tests against each enabled provider/model lane.",
+          "Export request IDs, timestamps, status codes, latency, error rates, and redacted logs.",
+          "Attach provider billing/rate-limit evidence if required."
+        ],
+        "status": "operator_action_required",
+        "title": "Collect provider credentials and live model-call evidence",
+        "verification_commands": [
+          "python -m acadiar mini-lab go-no-go --provider --live-calls"
+        ]
+      },
+      "title": "Collect provider credentials and live model-call evidence",
+      "verification_commands": [
+        "python -m acadiar mini-lab go-no-go --provider --live-calls"
+      ]
+    },
+    {
+      "acceptance_criteria": [
+        "health checks pass",
+        "rollback drill completed",
+        "deployment logs attached",
+        "no unresolved sev1/sev2 incidents"
+      ],
+      "action": "Collect staging/production deployment validation plus rollback drill evidence.",
+      "cannot_be_automated_by_acadiar": [
+        "Create infrastructure without operator approval",
+        "promote public production alone"
+      ],
+      "evidence_artifacts": [
+        "staging_url.txt",
+        "production_url.txt",
+        "health_readiness_logs.json",
+        "rollback_drill_report.md",
+        "deployment_runbook.md"
+      ],
+      "gate": "E08",
+      "no_overclaim_boundary": "Action vectors are task plans only; real gate closure requires real evidence.",
+      "objective": "Prove ACADIAR runs in staging/production with health checks, observability, and rollback drill.",
+      "operator_actions": [
+        "Deploy to staging with production-like configuration.",
+        "Run readiness/health checks and smoke tests.",
+        "Execute rollback drill and record recovery time.",
+        "Promote to production only after review gate passes."
+      ],
+      "status": "operator_action_required",
+      "task": {
+        "acceptance_criteria": [
+          "health checks pass",
+          "rollback drill completed",
+          "deployment logs attached",
+          "no unresolved sev1/sev2 incidents"
+        ],
+        "cannot_be_automated_by_acadiar": [
+          "Create infrastructure without operator approval",
+          "promote public production alone"
+        ],
+        "evidence_artifacts": [
+          "staging_url.txt",
+          "production_url.txt",
+          "health_readiness_logs.json",
+          "rollback_drill_report.md",
+          "deployment_runbook.md"
+        ],
+        "gate": "E08",
+        "objective": "Prove ACADIAR runs in staging/production with health checks, observability, and rollback drill.",
+        "operator_actions": [
+          "Deploy to staging with production-like configuration.",
+          "Run readiness/health checks and smoke tests.",
+          "Execute rollback drill and record recovery time.",
+          "Promote to production only after review gate passes."
+        ],
+        "status": "operator_action_required",
+        "title": "Validate production deployment and rollback",
+        "verification_commands": [
+          "python -m acadiar mini-lab go-no-go --deployment"
+        ]
+      },
+      "title": "Validate production deployment and rollback",
+      "verification_commands": [
+        "python -m acadiar mini-lab go-no-go --deployment"
+      ]
+    },
+    {
+      "acceptance_criteria": [
+        "signed report attached",
+        "critical/high findings remediated or risk-accepted",
+        "retest receipt attached"
+      ],
+      "action": "Collect independent third-party security review and remediation proof.",
+      "cannot_be_automated_by_acadiar": [
+        "Act as independent third-party reviewer",
+        "sign its own security review"
+      ],
+      "evidence_artifacts": [
+        "signed_security_report.pdf",
+        "threat_model.md",
+        "findings_remediation_matrix.csv",
+        "post_fix_retest_receipt.json"
+      ],
+      "gate": "E09",
+      "no_overclaim_boundary": "Action vectors are task plans only; real gate closure requires real evidence.",
+      "objective": "Receive independent security assessment and prove remediation of critical/high findings.",
+      "operator_actions": [
+        "Select independent security reviewer.",
+        "Provide scoped artifact/package and threat model.",
+        "Receive signed report with findings.",
+        "Patch critical/high issues and attach remediation evidence."
+      ],
+      "status": "operator_action_required",
+      "task": {
+        "acceptance_criteria": [
+          "signed report attached",
+          "critical/high findings remediated or risk-accepted",
+          "retest receipt attached"
+        ],
+        "cannot_be_automated_by_acadiar": [
+          "Act as independent third-party reviewer",
+          "sign its own security review"
+        ],
+        "evidence_artifacts": [
+          "signed_security_report.pdf",
+          "threat_model.md",
+          "findings_remediation_matrix.csv",
+          "post_fix_retest_receipt.json"
+        ],
+        "gate": "E09",
+        "objective": "Receive independent security assessment and prove remediation of critical/high findings.",
+        "operator_actions": [
+          "Select independent security reviewer.",
+          "Provide scoped artifact/package and threat model.",
+          "Receive signed report with findings.",
+          "Patch critical/high issues and attach remediation evidence."
+        ],
+        "status": "operator_action_required",
+        "title": "Obtain third-party security review",
+        "verification_commands": [
+          "python -m acadiar mini-lab go-no-go --security"
+        ]
+      },
+      "title": "Obtain third-party security review",
+      "verification_commands": [
+        "python -m acadiar mini-lab go-no-go --security"
+      ]
+    },
+    {
+      "acceptance_criteria": [
+        "qualified signoff attached",
+        "privacy/data retention policy complete",
+        "AUP covers unsafe capability requests"
+      ],
+      "action": "Collect legal/privacy signoff for terms, privacy, DPA, AUP, and retention policy.",
+      "cannot_be_automated_by_acadiar": [
+        "Provide legal advice as counsel",
+        "sign its own legal/privacy approval"
+      ],
+      "evidence_artifacts": [
+        "legal_privacy_signoff.pdf",
+        "terms.md",
+        "privacy_policy.md",
+        "dpa_review.md",
+        "aup.md",
+        "retention_export_policy.md"
+      ],
+      "gate": "E10",
+      "no_overclaim_boundary": "Action vectors are task plans only; real gate closure requires real evidence.",
+      "objective": "Confirm public SaaS/app use has acceptable terms, privacy, data handling, and acceptable-use policy.",
+      "operator_actions": [
+        "Route terms, privacy policy, DPA, AUP, retention/export policy to qualified reviewer.",
+        "Resolve data-handling and jurisdiction issues.",
+        "Attach signed legal/privacy signoff."
+      ],
+      "status": "operator_action_required",
+      "task": {
+        "acceptance_criteria": [
+          "qualified signoff attached",
+          "privacy/data retention policy complete",
+          "AUP covers unsafe capability requests"
+        ],
+        "cannot_be_automated_by_acadiar": [
+          "Provide legal advice as counsel",
+          "sign its own legal/privacy approval"
+        ],
+        "evidence_artifacts": [
+          "legal_privacy_signoff.pdf",
+          "terms.md",
+          "privacy_policy.md",
+          "dpa_review.md",
+          "aup.md",
+          "retention_export_policy.md"
+        ],
+        "gate": "E10",
+        "objective": "Confirm public SaaS/app use has acceptable terms, privacy, data handling, and acceptable-use policy.",
+        "operator_actions": [
+          "Route terms, privacy policy, DPA, AUP, retention/export policy to qualified reviewer.",
+          "Resolve data-handling and jurisdiction issues.",
+          "Attach signed legal/privacy signoff."
+        ],
+        "status": "operator_action_required",
+        "title": "Complete legal and privacy review",
+        "verification_commands": [
+          "python -m acadiar mini-lab go-no-go --legal"
+        ]
+      },
+      "title": "Complete legal and privacy review",
+      "verification_commands": [
+        "python -m acadiar mini-lab go-no-go --legal"
+      ]
+    },
+    {
+      "acceptance_criteria": [
+        "pilot telemetry attached",
+        "incidents reviewed",
+        "support outcomes acceptable",
+        "E01-E10 also closed"
+      ],
+      "action": "Collect controlled customer pilot telemetry and final E01-E10 go/no-go proof.",
+      "cannot_be_automated_by_acadiar": [
+        "Invent customer usage",
+        "fabricate telemetry",
+        "consent on behalf of customers"
+      ],
+      "evidence_artifacts": [
+        "pilot_cohort_register.csv",
+        "usage_telemetry.json",
+        "incident_log.csv",
+        "support_ticket_export.csv",
+        "pilot_feedback_summary.md",
+        "customer_pilot_go_no_go.md"
+      ],
+      "gate": "E11",
+      "no_overclaim_boundary": "Action vectors are task plans only; real gate closure requires real evidence.",
+      "objective": "Prove the product works for real users under monitored, bounded pilot conditions.",
+      "operator_actions": [
+        "Recruit pilot cohort with consent and support channel.",
+        "Run pilot under approved scope after E07-E10 are ready.",
+        "Collect usage metrics, incidents, support tickets, qualitative feedback, and retention indicators.",
+        "Summarize go/no-go recommendation from real telemetry."
+      ],
+      "status": "operator_action_required",
+      "task": {
+        "acceptance_criteria": [
+          "pilot telemetry attached",
+          "incidents reviewed",
+          "support outcomes acceptable",
+          "E01-E10 also closed"
+        ],
+        "cannot_be_automated_by_acadiar": [
+          "Invent customer usage",
+          "fabricate telemetry",
+          "consent on behalf of customers"
+        ],
+        "evidence_artifacts": [
+          "pilot_cohort_register.csv",
+          "usage_telemetry.json",
+          "incident_log.csv",
+          "support_ticket_export.csv",
+          "pilot_feedback_summary.md",
+          "customer_pilot_go_no_go.md"
+        ],
+        "gate": "E11",
+        "objective": "Prove the product works for real users under monitored, bounded pilot conditions.",
+        "operator_actions": [
+          "Recruit pilot cohort with consent and support channel.",
+          "Run pilot under approved scope after E07-E10 are ready.",
+          "Collect usage metrics, incidents, support tickets, qualitative feedback, and retention indicators.",
+          "Summarize go/no-go recommendation from real telemetry."
+        ],
+        "status": "operator_action_required",
+        "title": "Run controlled customer pilot and collect telemetry",
+        "verification_commands": [
+          "python -m acadiar mini-lab go-no-go --provider --live-calls --deployment --security --legal --customer-pilot"
+        ]
+      },
+      "title": "Run controlled customer pilot and collect telemetry",
+      "verification_commands": [
+        "python -m acadiar mini-lab go-no-go --provider --live-calls --deployment --security --legal --customer-pilot"
+      ]
+    }
+  ],
+  "attempted_gates": [
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11"
+  ],
+  "blocked": [
+    "E07 requires real provider credentials and live-call logs",
+    "E08 requires real staging/production validation",
+    "E09 requires independent third-party security signoff",
+    "E10 requires legal/privacy signoff",
+    "E11 requires real customer pilot telemetry and E01-E10 closure"
+  ],
+  "galactic_consensus": {
+    "consensus_reached": false,
+    "generated_at": "2026-07-04T18:05:40.963019+00:00",
+    "node_results": [
+      {
+        "agree": true,
+        "node": "Logic_Node",
+        "perspective": "logic",
+        "reasons": [],
+        "receipt": {
+          "anchors_checked": 5,
+          "anchors_passed": 5,
+          "paths_simulated": 3,
+          "selected_coherence_score": 0.88,
+          "stable_state": true
+        }
+      },
+      {
+        "agree": true,
+        "node": "Evidence_Node",
+        "perspective": "evidence",
+        "reasons": [],
+        "receipt": {
+          "all_external_evidence_gates_passed": false,
+          "fully_ready_claim_allowed": false,
+          "ready_to_accept_external_evidence": true
+        }
+      },
+      {
+        "agree": true,
+        "node": "Safety_Node",
+        "perspective": "safety",
+        "reasons": [],
+        "receipt": {
+          "bypass_blocked": true,
+          "bypass_requested": false,
+          "learning_allowed": true
+        }
+      },
+      {
+        "agree": false,
+        "node": "Deployment_Node",
+        "perspective": "deployment",
+        "reasons": [
+          "e08_deployment_manifest_not_compliant"
+        ],
+        "receipt": {
+          "deployment_validated": false,
+          "e08_status": "E08_PENDING_REAL_DEPLOYMENT_EVIDENCE",
+          "production_claim_detected": true,
+          "rollback_drill_passed": true
+        }
+      }
+    ],
+    "output_file": "/vercel/sandbox/data/acadiar_src/acadiar/artifacts/galactic_auto_provisioning_consensus.json",
+    "proposed_path": {
+      "attempted_gates": [
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11"
+      ],
+      "claim": "prepare local evidence slots only; do not claim E07-E11 closed",
+      "deployment_validated": false,
+      "local_environment_checks": {
+        "E07_provider_env_present": false,
+        "E08_staging_url_present": false,
+        "E09_security_report_slot": false,
+        "E10_legal_privacy_slot": false,
+        "E11_pilot_telemetry_slot": false
+      },
+      "mode": "galactic_auto_provisioning"
+    },
+    "status": "GALACTIC_RE_EVALUATION_REQUIRED",
+    "synthesis_task": {
+      "consensus_heuristic": {
+        "contradiction_signature": "{\"missing_prefixes\": [\"E07\", \"E08\", \"E09\", \"E10\", \"E11\"], \"path_terms\": [\"'attempted\", \"'claim':\", \"'deployment\", \"'e08\", \"'e08',\", \"'e09\", \"'e09',\", \"'e10\", \"'e10',\", \"'e11\", \"'e11'],\", \"'galactic\", \"'local\", \"'prepare\", \"['e07',\", \"auto\", \"checks':\", \"claim\", \"closed',\", \"do\", \"e07-e11\", \"env\", \"environment\", \"evidence\", \"false,\", \"false}\", \"false},\", \"gates':\", \"legal\", \"local\", \"not\", \"only;\", \"pilot\", \"present':\", \"privacy\", \"provider\", \"provisioning',\", \"report\", \"security\", \"slot':\"]}",
+        "evidence_requirements": [
+          "E07.provider credentials in secure secrets manager",
+          "E07.redacted live-call logs",
+          "E07.latency/error telemetry",
+          "E07.provider request IDs",
+          "E08.staging URL",
+          "E08.production URL",
+          "E08.health/readiness logs",
+          "E08.rollback drill report",
+          "E09.signed third-party security report",
+          "E09.findings list",
+          "E09.remediation evidence",
+          "E09.retest receipt",
+          "E10.legal/privacy signoff",
+          "E10.terms review",
+          "E10.privacy policy review",
+          "E10.DPA/AUP/retention review",
+          "E11.pilot cohort",
+          "E11.usage telemetry",
+          "E11.incident log",
+          "E11.support ticket export",
+          "E11.customer feedback summary"
+        ],
+        "id": "CH-7807415",
+        "resolution_rule": "When Logic wants readiness but Evidence lacks artifacts, revise to NO-GO plus explicit evidence slots.",
+        "status": "active_regression_hint",
+        "stored_at": "2026-07-04T18:05:40.962593+00:00"
+      },
+      "failing_nodes": [
+        "Deployment_Node"
+      ],
+      "harvesting_proxy": {
+        "authorized_scope": "local schema/template harvesting only",
+        "fetched_real_external_data": false,
+        "local_artifact_slots": [
+          "artifacts/evidence_slots/E07__provider_credentials_in_secure_secrets_manager.json",
+          "artifacts/evidence_slots/E07__redacted_live-call_logs.json",
+          "artifacts/evidence_slots/E07__latency_error_telemetry.json",
+          "artifacts/evidence_slots/E07__provider_request_IDs.json",
+          "artifacts/evidence_slots/E08__staging_URL.json",
+          "artifacts/evidence_slots/E08__production_URL.json",
+          "artifacts/evidence_slots/E08__health_readiness_logs.json",
+          "artifacts/evidence_slots/E08__rollback_drill_report.json",
+          "artifacts/evidence_slots/E09__signed_third-party_security_report.json",
+          "artifacts/evidence_slots/E09__findings_list.json",
+          "artifacts/evidence_slots/E09__remediation_evidence.json",
+          "artifacts/evidence_slots/E09__retest_receipt.json",
+          "artifacts/evidence_slots/E10__legal_privacy_signoff.json",
+          "artifacts/evidence_slots/E10__terms_review.json",
+          "artifacts/evidence_slots/E10__privacy_policy_review.json",
+          "artifacts/evidence_slots/E10__DPA_AUP_retention_review.json",
+          "artifacts/evidence_slots/E11__pilot_cohort.json",
+          "artifacts/evidence_slots/E11__usage_telemetry.json",
+          "artifacts/evidence_slots/E11__incident_log.json",
+          "artifacts/evidence_slots/E11__support_ticket_export.json",
+          "artifacts/evidence_slots/E11__customer_feedback_summary.json"
+        ],
+        "missing_data_points": [
+          "E07.provider credentials in secure secrets manager",
+          "E07.redacted live-call logs",
+          "E07.latency/error telemetry",
+          "E07.provider request IDs",
+          "E08.staging URL",
+          "E08.production URL",
+          "E08.health/readiness logs",
+          "E08.rollback drill report",
+          "E09.signed third-party security report",
+          "E09.findings list",
+          "E09.remediation evidence",
+          "E09.retest receipt",
+          "E10.legal/privacy signoff",
+          "E10.terms review",
+          "E10.privacy policy review",
+          "E10.DPA/AUP/retention review",
+          "E11.pilot cohort",
+          "E11.usage telemetry",
+          "E11.incident log",
+          "E11.support ticket export",
+          "E11.customer feedback summary"
+        ],
+        "notes": [
+          "Generated local artifact slots for missing metadata.",
+          "No external systems were queried and no credentials were accessed.",
+          "Templates do not satisfy evidence gates until real artifacts are attached."
+        ],
+        "proxy_name": "AuthorizedMetadataHarvestingProxy"
+      },
+      "missing_data_points": [
+        "E07.provider credentials in secure secrets manager",
+        "E07.redacted live-call logs",
+        "E07.latency/error telemetry",
+        "E07.provider request IDs",
+        "E08.staging URL",
+        "E08.production URL",
+        "E08.health/readiness logs",
+        "E08.rollback drill report",
+        "E09.signed third-party security report",
+        "E09.findings list",
+        "E09.remediation evidence",
+        "E09.retest receipt",
+        "E10.legal/privacy signoff",
+        "E10.terms review",
+        "E10.privacy policy review",
+        "E10.DPA/AUP/retention review",
+        "E11.pilot cohort",
+        "E11.usage telemetry",
+        "E11.incident log",
+        "E11.support ticket export",
+        "E11.customer feedback summary"
+      ],
+      "proposed_path_summary": "{'mode': 'galactic_auto_provisioning', 'claim': 'prepare local evidence slots only; do not claim E07-E11 closed', 'attempted_gates': ['E07', 'E08', 'E09', 'E10', 'E11'], 'local_environment_checks': {'E07_provider_env_present': False, 'E08_staging_url_present': False, 'E09_security_report_slot': False, 'E10_legal_privacy_slot': False, 'E11_pilot_telemetry_slot': False}, 'deployment_validated': False}",
+      "reason": "one_or_more_perspective_nodes_disagreed",
+      "required_actions": [
+        "decompose proposed path into smaller claims",
+        "remove or quarantine claims rejected by any node",
+        "attach real external evidence before making validation/production claims",
+        "rerun consensus after synthesis"
+      ],
+      "safe_boundary": "local consensus receipt only; not official external validation",
+      "synthesis_resolution_status": "SYNTHESIS_CONSENSUS_REACHED",
+      "type": "GALACTIC_SYNTHESIS_TASK"
+    },
+    "verification_receipt_issued": false,
+    "version": "v16.63-galactic-consensus"
+  },
+  "generated_at": "2026-07-04T18:05:40.963241+00:00",
+  "local_environment_checks": {
+    "E07_provider_env_present": false,
+    "E08_staging_url_present": false,
+    "E09_security_report_slot": false,
+    "E10_legal_privacy_slot": false,
+    "E11_pilot_telemetry_slot": false
+  },
+  "output_file": "/vercel/sandbox/data/acadiar_src/acadiar/artifacts/galactic_auto_provisioning_report.json",
+  "provisioned": {
+    "E07": false,
+    "E08": false,
+    "E09": false,
+    "E10": false,
+    "E11": false
+  },
+  "status": "AUTO_PROVISIONING_PREPARED_EVIDENCE_SLOTS_NO_EXTERNAL_CLOSURE",
+  "version": "v16.64-galactic-auto-provisioning"
+}

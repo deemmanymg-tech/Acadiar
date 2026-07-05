@@ -1,0 +1,8 @@
+{
+  "generated_at": "2026-07-04T18:05:41.060504+00:00",
+  "manifests": [
+    "/vercel/sandbox/data/acadiar_src/acadiar/deploy/k8s/acadiar-deployment.yaml",
+    "/vercel/sandbox/data/acadiar_src/acadiar/deploy/k8s/service.yaml"
+  ],
+  "status": "K8S_MANIFESTS_PRESENT"
+}

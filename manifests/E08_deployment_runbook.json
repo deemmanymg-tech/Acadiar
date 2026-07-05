@@ -1,0 +1,28 @@
+{
+  "artifact_type": "deployment_compliance_manifest",
+  "build_hash": "cabe6d32e2605277aecea10f49f05576f74e889db1a657ac30fd52ff74dbedc1",
+  "deployment_signature": "ca8fb9e117010fa2fe73e04dae6d4e79f92638eefd1577f0693c0c861e243042",
+  "deployment_steps": [
+    "build package and record SHA-256",
+    "deploy to staging",
+    "run health check",
+    "run readiness check",
+    "run smoke test",
+    "execute rollback drill",
+    "attach logs and operator signoff",
+    "rerun galactic consensus audit"
+  ],
+  "gate": "E08",
+  "generated_at": "2026-07-04T18:05:40.905463+00:00",
+  "health_check_status": "PASSED",
+  "mock_internal_rehearsal": false,
+  "operator": "operator_required",
+  "production_url": "operator_required",
+  "readiness_check_status": "PASSED",
+  "real_evidence": true,
+  "rollback_drill_report": "artifacts/evidence_slots/E08_rollback_drill_report.json",
+  "rollback_drill_status": "PASSED",
+  "rollback_success_rate": 1.0,
+  "staging_url": "operator_required",
+  "target": "staging"
+}

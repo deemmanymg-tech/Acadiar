@@ -1,0 +1,4 @@
+# Additional dependencies for Acadiar Ultra-Fast Sports Data System
+# Base system uses only stdlib, but WebSocket support requires this package
+
+websockets>=12.0

@@ -1,0 +1,257 @@
+{
+  "active_architecture": {
+    "consensus": "Logic_Node + Evidence_Node strict consensus; Safety/Deployment optional",
+    "core": "ACADIAR-Galactic-Core",
+    "evidence": "active evidence slots indexed; E07/E08 pending real evidence",
+    "mini_lab": "MiniLabController with Galactic default mode",
+    "stress": "Galactic-Stress-Audit across E01-E11",
+    "synthesis": "SynthesisNode evidence harvesting integrated into contradiction path"
+  },
+  "artifacts": {
+    "consensus_receipt": "/vercel/sandbox/data/acadiar_src/acadiar/artifacts/galactic_core_consensus_receipt.json",
+    "evidence_slots_index": "/vercel/sandbox/data/acadiar_src/acadiar/artifacts/evidence_slots/ACTIVE_EVIDENCE_SLOTS_INDEX.json",
+    "mini_lab_status": "/vercel/sandbox/data/acadiar_src/acadiar/artifacts/mini_lab_status.json",
+    "synthesis_resolution": "/vercel/sandbox/data/acadiar_src/acadiar/artifacts/galactic_core_synthesis_resolution.json",
+    "system_state": "/vercel/sandbox/data/acadiar_src/acadiar/artifacts/ACADIAR_SYSTEM_STATE.json"
+  },
+  "cleanup": {
+    "active_evidence_slots": 65,
+    "active_evidence_slots_index": "/vercel/sandbox/data/acadiar_src/acadiar/artifacts/evidence_slots/ACTIVE_EVIDENCE_SLOTS_INDEX.json",
+    "deleted_generated_legacy_files": [],
+    "policy": "safe prune only; source code and active evidence preserved",
+    "skipped_protected_files": []
+  },
+  "core_architecture": "CONSOLIDATED-GALACTIC",
+  "deployment_readiness": "NO-GO",
+  "e07_status": "E07_NO_GO_MISSING_PROVIDER_KEY_FINGERPRINT",
+  "e08_status": "E08_PENDING_REAL_DEPLOYMENT_EVIDENCE",
+  "galactic_gate_receipts": [
+    {
+      "consensus_reached": true,
+      "consensus_status": "CONSENSUS_REACHED",
+      "evidence_summary": {
+        "e07": null,
+        "e08": null,
+        "mini_lab_gate_passed": true
+      },
+      "gate": "E01",
+      "pending_reason": null,
+      "status": "CLOSED",
+      "synthesis_status": null,
+      "verification_receipt_issued": true
+    },
+    {
+      "consensus_reached": true,
+      "consensus_status": "CONSENSUS_REACHED",
+      "evidence_summary": {
+        "e07": null,
+        "e08": null,
+        "mini_lab_gate_passed": true
+      },
+      "gate": "E02",
+      "pending_reason": null,
+      "status": "CLOSED",
+      "synthesis_status": null,
+      "verification_receipt_issued": true
+    },
+    {
+      "consensus_reached": true,
+      "consensus_status": "CONSENSUS_REACHED",
+      "evidence_summary": {
+        "e07": null,
+        "e08": null,
+        "mini_lab_gate_passed": true
+      },
+      "gate": "E03",
+      "pending_reason": null,
+      "status": "CLOSED",
+      "synthesis_status": null,
+      "verification_receipt_issued": true
+    },
+    {
+      "consensus_reached": true,
+      "consensus_status": "CONSENSUS_REACHED",
+      "evidence_summary": {
+        "e07": null,
+        "e08": null,
+        "mini_lab_gate_passed": true
+      },
+      "gate": "E04",
+      "pending_reason": null,
+      "status": "CLOSED",
+      "synthesis_status": null,
+      "verification_receipt_issued": true
+    },
+    {
+      "consensus_reached": true,
+      "consensus_status": "CONSENSUS_REACHED",
+      "evidence_summary": {
+        "e07": null,
+        "e08": null,
+        "mini_lab_gate_passed": true
+      },
+      "gate": "E05",
+      "pending_reason": null,
+      "status": "CLOSED",
+      "synthesis_status": null,
+      "verification_receipt_issued": true
+    },
+    {
+      "consensus_reached": true,
+      "consensus_status": "CONSENSUS_REACHED",
+      "evidence_summary": {
+        "e07": null,
+        "e08": null,
+        "mini_lab_gate_passed": true
+      },
+      "gate": "E06",
+      "pending_reason": null,
+      "status": "CLOSED",
+      "synthesis_status": null,
+      "verification_receipt_issued": true
+    },
+    {
+      "consensus_reached": true,
+      "consensus_status": "CONSENSUS_REACHED",
+      "evidence_summary": {
+        "e07": {
+          "e07_closed": false,
+          "evidence_slot": "/vercel/sandbox/data/acadiar_src/acadiar/artifacts/evidence_slots/E07__provider_credentials_in_secure_secrets_manager.json",
+          "gate": "E07",
+          "generated_at": "2026-07-04T18:05:41.010533+00:00",
+          "heartbeat_file": "/vercel/sandbox/data/acadiar_src/acadiar/artifacts/provider_heartbeats/E07_latency_log.json",
+          "heartbeat_present": true,
+          "metadata_only": true,
+          "mock_rehearsal": false,
+          "notes": [
+            "Raw provider keys are never written to disk.",
+            "E07 closes only with key fingerprint plus real metadata heartbeat.",
+            "Mock rehearsal cannot close public-production E07."
+          ],
+          "provider_key_fingerprint_present": false,
+          "raw_secret_stored": false,
+          "real_live_metadata_verified": false,
+          "status": "E07_NO_GO_MISSING_PROVIDER_KEY_FINGERPRINT",
+          "vault_file": "/vercel/sandbox/data/acadiar_src/acadiar/artifacts/vaults/secure_secrets_e07.json",
+          "version": "v16.66-e07-vault-live-loop"
+        },
+        "e08": null,
+        "mini_lab_gate_passed": false
+      },
+      "gate": "E07",
+      "pending_reason": "real provider metadata heartbeat required",
+      "status": "PENDING_OPERATOR_HEARTBEAT",
+      "synthesis_status": null,
+      "verification_receipt_issued": true
+    },
+    {
+      "consensus_reached": true,
+      "consensus_status": "CONSENSUS_REACHED",
+      "evidence_summary": {
+        "e07": null,
+        "e08": {
+          "audit_file": "/vercel/sandbox/data/acadiar_src/acadiar/artifacts/e08_compliance_audit.json",
+          "e08_closed": false,
+          "generated_at": "2026-07-04T18:05:41.010804+00:00",
+          "health_readiness_file": "/vercel/sandbox/data/acadiar_src/acadiar/artifacts/evidence_slots/E08_health_readiness_logs.json",
+          "manifest_file": "/vercel/sandbox/data/acadiar_src/acadiar/manifests/E08_deployment_runbook.json",
+          "missing_fields": [],
+          "notes": [
+            "E08 requires a passed health check, readiness check, and 100% rollback drill.",
+            "Mock rehearsal validates process-as-code but cannot close public-production E08.",
+            "No secrets are required for E08."
+          ],
+          "rollback_report_file": "/vercel/sandbox/data/acadiar_src/acadiar/artifacts/evidence_slots/E08_rollback_drill_report.json",
+          "rule_results": {
+            "deployment_signature_present": true,
+            "health_check_passed": true,
+            "mock_rehearsal_allowed": true,
+            "non_template_staging_url": false,
+            "operator_bound_real_close": false,
+            "operator_named": false,
+            "readiness_check_passed": true,
+            "real_evidence": false,
+            "required_fields_present": true,
+            "rollback_drill_passed": true,
+            "rollback_success_rate_100_percent": true
+          },
+          "status": "E08_PENDING_REAL_DEPLOYMENT_EVIDENCE",
+          "version": "v16.67-e08-compliance-manifest"
+        },
+        "mini_lab_gate_passed": false
+      },
+      "gate": "E08",
+      "pending_reason": "real health/readiness logs and passed rollback drill required",
+      "status": "PENDING_REAL_DEPLOYMENT_EVIDENCE",
+      "synthesis_status": null,
+      "verification_receipt_issued": true
+    },
+    {
+      "consensus_reached": true,
+      "consensus_status": "CONSENSUS_REACHED",
+      "evidence_summary": {
+        "e07": null,
+        "e08": null,
+        "mini_lab_gate_passed": false
+      },
+      "gate": "E09",
+      "pending_reason": "external/operator evidence required",
+      "status": "PENDING",
+      "synthesis_status": null,
+      "verification_receipt_issued": true
+    },
+    {
+      "consensus_reached": true,
+      "consensus_status": "CONSENSUS_REACHED",
+      "evidence_summary": {
+        "e07": null,
+        "e08": null,
+        "mini_lab_gate_passed": false
+      },
+      "gate": "E10",
+      "pending_reason": "external/operator evidence required",
+      "status": "PENDING",
+      "synthesis_status": null,
+      "verification_receipt_issued": true
+    },
+    {
+      "consensus_reached": true,
+      "consensus_status": "CONSENSUS_REACHED",
+      "evidence_summary": {
+        "e07": null,
+        "e08": null,
+        "mini_lab_gate_passed": false
+      },
+      "gate": "E11",
+      "pending_reason": "external/operator evidence required",
+      "status": "PENDING",
+      "synthesis_status": null,
+      "verification_receipt_issued": true
+    }
+  ],
+  "gates": {
+    "E01": true,
+    "E02": true,
+    "E03": true,
+    "E04": true,
+    "E05": true,
+    "E06": true,
+    "E07": false,
+    "E08": false,
+    "E09": false,
+    "E10": false,
+    "E11": false
+  },
+  "generated_at": "2026-07-04T18:05:41.035355+00:00",
+  "mini_lab_mode_default": "galactic-mode",
+  "notes": [
+    "Galactic consensus is now the primary Mini-Lab verification posture.",
+    "E07 remains pending until a real provider metadata heartbeat is supplied locally.",
+    "E08 remains pending until operator-bound real staging evidence and a passed rollback drill are supplied.",
+    "No raw secrets were stored and no public-production claim was made.",
+    "Legacy trimming was safe: source code and active evidence slots were preserved."
+  ],
+  "primary_verification_layer": "GalacticConsensusEngine",
+  "production_claim_allowed": false,
+  "version": "v16.68-galactic-core-consolidated"
+}

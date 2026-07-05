@@ -1,0 +1,20 @@
+{
+  "boundary": "retrieves a public image only when terms allow; no camera control or identity extraction",
+  "generated_at": "2026-07-04T18:05:41.058625+00:00",
+  "identity_processing": false,
+  "live_fetch": {
+    "byte_count": 9,
+    "content_type": "image/jpeg",
+    "error": null,
+    "fetched_at": "2026-07-04T18:05:41.058387+00:00",
+    "ok": true,
+    "sha256": "7c4d4731df743de3b0500a474295ac709d9e2870080f9e2e5c88ec93cc256593",
+    "status_code": 200,
+    "url": "file:///tmp/tmphb9t7s_n/img.jpg"
+  },
+  "looks_like_image": true,
+  "plate_recognition": false,
+  "saved_image": "/vercel/sandbox/data/acadiar_src/acadiar/artifacts/live/camera_images/ea04748055f8cbc5.jpg",
+  "tool": "TrafficCameraLiveIngestor.retrieve_public_image",
+  "url": "file:///tmp/tmphb9t7s_n/img.jpg"
+}

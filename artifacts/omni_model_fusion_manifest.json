@@ -1,0 +1,58 @@
+{
+  "authority": "ACADIAR",
+  "blockers": [
+    "provider credentials not supplied in chat",
+    "live provider calls not verified",
+    "external evidence gates not passed",
+    "production deployment not validated",
+    "legal/security third-party signoff not supplied",
+    "gpt-5.6-sol restricted access not supplied/verified"
+  ],
+  "lanes": {
+    "claude-fable-5": {
+      "availability": "found generally available",
+      "provider": "Anthropic",
+      "role": "deep architect"
+    },
+    "claude-sonnet-5": {
+      "availability": "found available",
+      "provider": "Anthropic",
+      "role": "governor and scale executor"
+    },
+    "deepseek-v4-pro": {
+      "availability": "found preview/open weights/API",
+      "provider": "DeepSeek",
+      "role": "cost/long-context/self-host lane"
+    },
+    "gemini-3.5-flash": {
+      "availability": "found GA docs",
+      "provider": "Google",
+      "role": "multimodal scale/cost lane"
+    },
+    "gpt-5.5": {
+      "availability": "found API docs",
+      "provider": "OpenAI",
+      "role": "decision synthesizer and tool ecosystem"
+    },
+    "gpt-5.6-sol": {
+      "availability": "found limited preview; not generally available; requires trusted-partner/government-approved access",
+      "hard_limit": "optional lane only until provider access and live calls are verified",
+      "provider": "OpenAI",
+      "role": "restricted frontier Sol lane / high-rigor security and verification reviewer"
+    },
+    "grok-4.3": {
+      "availability": "found release notes/docs",
+      "provider": "xAI",
+      "role": "live truth contrarian"
+    },
+    "grok-build-0.1": {
+      "availability": "docs referenced; verify exact API access",
+      "provider": "xAI",
+      "role": "real-time builder"
+    }
+  },
+  "model_outputs_are": "proposal_only",
+  "public_production_ready_today": false,
+  "public_release_candidate_today": true,
+  "version": "v16.31-omni-fusion"
+}

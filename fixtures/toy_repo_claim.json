@@ -1,0 +1,8 @@
+{
+  "text": "toy repo passes lint and unit tests",
+  "source": "toy_repo",
+  "protected_action": false,
+  "requested_scope": "read",
+  "declared_scope": "read",
+  "stages": ["gate", "receipt"]
+}

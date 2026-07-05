@@ -1,0 +1,7 @@
+{
+  "last_event_id": "dd3a51598a6b75b5f48647b861661098",
+  "last_receipt_id": "36e9f375-8f52-4259-bebc-f6a0f39d4947",
+  "ledger_path": "/vercel/sandbox/data/acadiar_merge/acadiar/.evidence/event_ledger/events.jsonl",
+  "note": "Authoritative receipt lives in the append-only EventLedger.",
+  "version": "v16.70-single-control-plane"
+}

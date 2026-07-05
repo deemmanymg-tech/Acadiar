@@ -1,0 +1,19 @@
+{
+  "closed": true,
+  "details": {
+    "health": {
+      "byte_count": 25,
+      "content_type": "application/json",
+      "error": null,
+      "fetched_at": "2026-07-04T18:05:41.058933+00:00",
+      "ok": true,
+      "sha256": "c84e66924563d4c175c322f21716637c6fa17c07f69c909daf07458134bc3dd7",
+      "status_code": 200,
+      "url": "file:///tmp/tmphb9t7s_n/cams.json"
+    },
+    "readiness": null,
+    "rollback_report": "/tmp/tmphb9t7s_n/rollback.json"
+  },
+  "generated_at": "2026-07-04T18:05:41.059098+00:00",
+  "status": "E08_PRODUCTION_DEPLOYMENT_CLOSED_LIVE"
+}

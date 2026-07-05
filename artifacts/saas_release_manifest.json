@@ -1,0 +1,75 @@
+{
+  "audit_and_evidence_logs": {
+    "customer_audit_export": "docs/saas_artifacts/audit_and_evidence_logs.md#customer_audit_export",
+    "receipt_schema": "docs/saas_artifacts/audit_and_evidence_logs.md#receipt_schema",
+    "replay_path": "docs/saas_artifacts/audit_and_evidence_logs.md#replay_path",
+    "tamper_evidence": "docs/saas_artifacts/audit_and_evidence_logs.md#tamper_evidence"
+  },
+  "billing_and_entitlements": {
+    "billing_failure_policy": "docs/saas_artifacts/billing_and_entitlements.md#billing_failure_policy",
+    "entitlement_checks": "docs/saas_artifacts/billing_and_entitlements.md#entitlement_checks",
+    "plan_catalog": "docs/saas_artifacts/billing_and_entitlements.md#plan_catalog",
+    "usage_metering": "docs/saas_artifacts/billing_and_entitlements.md#usage_metering"
+  },
+  "customer_onboarding_and_support": {
+    "docs": "README.md; docs/DEPLOYMENT.md; docs/SAAS_RELEASE_READINESS.md; docs/EXTERNAL_EVIDENCE_GATES.md; SECURITY.md",
+    "onboarding_flow": "docs/saas_artifacts/customer_onboarding_and_support.md#onboarding_flow",
+    "status_page_process": "docs/saas_artifacts/customer_onboarding_and_support.md#status_page_process",
+    "support_channel": "docs/saas_artifacts/customer_onboarding_and_support.md#support_channel"
+  },
+  "data_retention_and_export": {
+    "backup_restore_test": "docs/saas_artifacts/data_retention_and_export.md#backup_restore_test",
+    "deletion_policy": "docs/saas_artifacts/data_retention_and_export.md#deletion_policy",
+    "export_format": "docs/saas_artifacts/data_retention_and_export.md#export_format",
+    "retention_policy": "docs/saas_artifacts/data_retention_and_export.md#retention_policy"
+  },
+  "identity_and_access": {
+    "auth_provider": "docs/saas_artifacts/identity_and_access.md#auth_provider",
+    "least_privilege_matrix": "docs/saas_artifacts/identity_and_access.md#least_privilege_matrix",
+    "operator_roles": "docs/saas_artifacts/identity_and_access.md#operator_roles",
+    "token_expiry": "docs/saas_artifacts/identity_and_access.md#token_expiry"
+  },
+  "incident_rollback_and_nullfield": {
+    "containment_trigger": "docs/saas_artifacts/incident_rollback_and_nullfield.md#containment_trigger",
+    "incident_runbook": "docs/saas_artifacts/incident_rollback_and_nullfield.md#incident_runbook",
+    "manual_reactivation": "docs/saas_artifacts/incident_rollback_and_nullfield.md#manual_reactivation",
+    "rollback_plan": "docs/saas_artifacts/incident_rollback_and_nullfield.md#rollback_plan"
+  },
+  "legal_compliance_and_terms": {
+    "acceptable_use_policy": "docs/saas_artifacts/legal_compliance_and_terms.md#acceptable_use_policy",
+    "data_processing_terms": "docs/saas_artifacts/legal_compliance_and_terms.md#data_processing_terms",
+    "privacy_policy": "docs/saas_artifacts/legal_compliance_and_terms.md#privacy_policy",
+    "terms": "docs/saas_artifacts/legal_compliance_and_terms.md#terms"
+  },
+  "observability_and_alerting": {
+    "alert_routes": "docs/saas_artifacts/observability_and_alerting.md#alert_routes",
+    "health_endpoint": "docs/saas_artifacts/observability_and_alerting.md#health_endpoint",
+    "metrics": "docs/saas_artifacts/observability_and_alerting.md#metrics",
+    "readiness_endpoint": "docs/saas_artifacts/observability_and_alerting.md#readiness_endpoint"
+  },
+  "rate_limit_and_abuse": {
+    "abuse_detection": "docs/saas_artifacts/rate_limit_and_abuse.md#abuse_detection",
+    "quota_enforcement": "docs/saas_artifacts/rate_limit_and_abuse.md#quota_enforcement",
+    "rate_limit_policy": "docs/saas_artifacts/rate_limit_and_abuse.md#rate_limit_policy",
+    "safe_degradation": "docs/saas_artifacts/rate_limit_and_abuse.md#safe_degradation"
+  },
+  "release_artifact_and_ci": {
+    "changelog": "CHANGELOG.md + docs/SAAS_RELEASE_READINESS.md",
+    "checksum": "artifacts/SHA256SUMS",
+    "ci_run": "python -m unittest discover -s tests -q; python scripts/run_tests.py; python -m compileall -q acadiar",
+    "signed_artifact": "operator signature required before production distribution; local zip generated unsigned",
+    "version": "16.30.0"
+  },
+  "security_review_and_threat_model": {
+    "known_risks": "docs/saas_artifacts/security_review_and_threat_model.md#known_risks",
+    "mitigations": "docs/saas_artifacts/security_review_and_threat_model.md#mitigations",
+    "security_review": "docs/saas_artifacts/security_review_and_threat_model.md#security_review",
+    "threat_model": "docs/saas_artifacts/security_review_and_threat_model.md#threat_model"
+  },
+  "tenant_isolation": {
+    "cross_tenant_tests": "tests/test_saas_release.py + artifact contract; deployer must add live multi-tenant integration tests",
+    "data_partitioning": "docs/saas_artifacts/tenant_isolation.md#data_partitioning",
+    "isolation_boundary": "docs/saas_artifacts/tenant_isolation.md#isolation_boundary",
+    "tenant_id_model": "docs/saas_artifacts/tenant_isolation.md#tenant_id_model"
+  }
+}

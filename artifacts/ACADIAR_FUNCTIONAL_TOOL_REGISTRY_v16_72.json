@@ -1,0 +1,109 @@
+{
+  "tools": [
+    {
+      "call": "PublicSatelliteLiveIngestor().ingest_celestrak_active()",
+      "category": "Live satellite",
+      "description": "Reads real public CelesTrak orbital JSON when internet is available.",
+      "name": "ingest_celestrak_active",
+      "requires": "network",
+      "scenario": "Verify active satellite catalog coverage."
+    },
+    {
+      "call": "PublicSatelliteLiveIngestor().ingest_nasa_gibs_capabilities()",
+      "category": "Live satellite",
+      "description": "Reads NASA GIBS public WMTS capabilities.",
+      "name": "ingest_nasa_gibs_capabilities",
+      "requires": "network",
+      "scenario": "Discover public satellite imagery layers."
+    },
+    {
+      "call": "TrafficCameraLiveIngestor().ingest_json_api(url)",
+      "category": "Live traffic cameras",
+      "description": "Reads operator-supplied public traffic/camera JSON API.",
+      "name": "ingest_json_api",
+      "requires": "terms-approved public URL",
+      "scenario": "Ingest city/DOT public traffic camera metadata."
+    },
+    {
+      "call": "TrafficCameraLiveIngestor().retrieve_public_image(url)",
+      "category": "Live traffic cameras",
+      "description": "Downloads one terms-approved public image and stores hash/bytes without identity processing.",
+      "name": "retrieve_public_image",
+      "requires": "terms-approved public image URL",
+      "scenario": "Verify a public road-condition camera snapshot."
+    },
+    {
+      "call": "ExternalProviderLiveCaller().heartbeat()",
+      "category": "Provider",
+      "description": "Calls configured provider endpoint with env key and stores redacted heartbeat metadata.",
+      "name": "heartbeat",
+      "requires": "ACADIAR_PROVIDER_ENDPOINT + E07_PROVIDER_KEY",
+      "scenario": "Close E07 only after real provider heartbeat."
+    },
+    {
+      "call": "ProductionDeploymentValidator().validate()",
+      "category": "Deployment",
+      "description": "Checks live health/readiness URL and rollback report file.",
+      "name": "validate",
+      "requires": "ACADIAR_HEALTH_URL + rollback file",
+      "scenario": "Close E08 only after real deployment validation."
+    },
+    {
+      "call": "CustomerTelemetryValidator().validate(file)",
+      "category": "External evidence",
+      "description": "Validates real customer pilot telemetry packet.",
+      "name": "customer telemetry",
+      "requires": "real telemetry JSON",
+      "scenario": "Close E11 customer pilot evidence."
+    },
+    {
+      "call": "ThirdPartySignoffValidator().validate(security_report, legal_signoff)",
+      "category": "External evidence",
+      "description": "Hashes third-party security and legal/privacy signoff files.",
+      "name": "security/legal signoff",
+      "requires": "signed report files",
+      "scenario": "Close E09/E10 after external reviews."
+    },
+    {
+      "call": "GPUClusterManager().detect_gpus()",
+      "category": "GPU/cluster",
+      "description": "Detects real local NVIDIA GPUs via nvidia-smi.",
+      "name": "detect_gpus",
+      "requires": "GPU host",
+      "scenario": "Schedule GPU tasks only when GPUs exist."
+    },
+    {
+      "call": "KubernetesDeploymentManager().apply_if_authorized()",
+      "category": "Kubernetes",
+      "description": "Validates manifests and applies with kubectl only if ACADIAR_K8S_APPLY=1.",
+      "name": "apply_if_authorized",
+      "requires": "kubectl + operator env",
+      "scenario": "Production cluster rollout."
+    },
+    {
+      "call": "LiveLLMClient().generate(prompt)",
+      "category": "Real AI",
+      "description": "OpenAI-compatible live LLM call via configured endpoint/key.",
+      "name": "LiveLLMClient.generate",
+      "requires": "ACADIAR_LLM_ENDPOINT + key",
+      "scenario": "Replace echo/stub reasoner with real LLM response."
+    },
+    {
+      "call": "LiveEmbeddingClient().embed(text)",
+      "category": "Real AI",
+      "description": "Provider-backed real embedding call.",
+      "name": "LiveEmbeddingClient.embed",
+      "requires": "ACADIAR_EMBEDDINGS_ENDPOINT + key",
+      "scenario": "Create real semantic vectors."
+    },
+    {
+      "call": "QdrantVectorStoreClient().health()",
+      "category": "Vector DB",
+      "description": "Checks live Qdrant vector DB collections endpoint.",
+      "name": "QdrantVectorStoreClient.health",
+      "requires": "QDRANT_URL",
+      "scenario": "Verify real vector database connectivity."
+    }
+  ],
+  "version": "v16.72-live-tooling"
+}

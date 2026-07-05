@@ -1,0 +1,8 @@
+{
+  "content_logged": false,
+  "error_code": "PROVIDER_KEY_NOT_INJECTED",
+  "latency_ms": null,
+  "real_live_metadata_verified": false,
+  "status": "HEARTBEAT_NOT_STARTED",
+  "version": "v16.66-e07-vault-live-loop"
+}

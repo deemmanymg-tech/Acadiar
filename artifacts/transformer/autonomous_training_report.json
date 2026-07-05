@@ -1,0 +1,74 @@
+{
+  "autonomous_expansion_completed": true,
+  "autonomous_training_completed": true,
+  "curriculum_chars": 120000,
+  "frontier_training_claim": false,
+  "full_foundation_model_claim": false,
+  "history": [
+    {
+      "loss": 4.979058,
+      "step": 0
+    },
+    {
+      "loss": 2.822634,
+      "step": 3
+    },
+    {
+      "loss": 5.181284,
+      "step": 6
+    },
+    {
+      "loss": 5.73988,
+      "step": 9
+    },
+    {
+      "loss": 1.550675,
+      "step": 12
+    },
+    {
+      "loss": 1.038708,
+      "step": 15
+    },
+    {
+      "loss": 3.802795,
+      "step": 18
+    },
+    {
+      "loss": 5.654381,
+      "step": 21
+    },
+    {
+      "loss": 0.492761,
+      "step": 23
+    }
+  ],
+  "loss_after": 4.87453,
+  "loss_before": 4.485506,
+  "loss_improved": false,
+  "model_path": "artifacts/transformer/acadiar_autonomously_trained_transformer.json",
+  "next_needed_for_real_full_training": [
+    "large licensed corpus",
+    "GPU/TPU cluster",
+    "distributed training stack",
+    "tokenizer at scale",
+    "checkpointing",
+    "eval harness",
+    "safety/post-training",
+    "external validation",
+    "deployment monitoring"
+  ],
+  "tokens": 120000,
+  "training_config": {
+    "context_size": 128,
+    "d_ff": 64,
+    "d_model": 32,
+    "learning_rate": 0.08,
+    "max_steps": 24,
+    "n_heads": 4,
+    "n_layers": 2,
+    "seed": 20260703
+  },
+  "truth_boundary": "bounded local autonomous training of a toy decoder transformer; not frontier-scale pretraining",
+  "version": "v16.38-autonomous-transformer-training",
+  "vocab_size": 89
+}

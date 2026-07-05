@@ -1,0 +1,47 @@
+{
+  "control_help": {
+    "agent_stage_enabled": "Stage 4 agent runtime flag; OFF until control plane is stable.",
+    "async_memory_writes": "Keep memory persistence non-blocking.",
+    "chat_enabled": "Master chat response switch.",
+    "deep_logic_mode": "Route ordinary prompts through deep-logic mode when suitable.",
+    "e07_live_provider_bridge": "Operator-local provider bridge; OFF until local heartbeat/key evidence exists.",
+    "e08_real_deployment_close": "Real deployment close switch; OFF until real staging/rollback evidence exists.",
+    "evidence_compaction": "Keep reversal receipts in the EventLedger instead of micro-files.",
+    "external_actions_enabled": "Allow external side-effect actions; OFF by default.",
+    "galactic_consensus_default": "Use Galactic consensus as the default validation posture.",
+    "os_optimization_layer": "Use optimized OS pipeline primitives.",
+    "production_claim_lock": "Block public-production claims until all external gates close.",
+    "single_control_plane": "Route state/history/policy through the single control plane.",
+    "tool_execution_enabled": "Allow tool execution from chat control center; OFF by default.",
+    "voice_mode": "Use ACADIAR voice-pack style responses."
+  },
+  "controls": {
+    "agent_stage_enabled": false,
+    "async_memory_writes": true,
+    "chat_enabled": true,
+    "deep_logic_mode": true,
+    "e07_live_provider_bridge": false,
+    "e08_real_deployment_close": false,
+    "evidence_compaction": true,
+    "external_actions_enabled": false,
+    "galactic_consensus_default": true,
+    "os_optimization_layer": true,
+    "production_claim_lock": true,
+    "single_control_plane": true,
+    "tool_execution_enabled": false,
+    "voice_mode": true
+  },
+  "safety_boundary": {
+    "locked_off_controls": [
+      "agent_stage_enabled",
+      "e07_live_provider_bridge",
+      "e08_real_deployment_close",
+      "external_actions_enabled",
+      "tool_execution_enabled"
+    ],
+    "production_claim_allowed": false,
+    "raw_secrets_allowed_in_chat": false
+  },
+  "updated_at": "2026-07-03T23:18:28.415340+00:00",
+  "version": "v16.71-unified-chat-control-center"
+}

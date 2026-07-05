@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "acadiar"
+version = "16.73.0"
+description = "Acadiar - clean-room, simulation-only safety-oversight runtime (Cerberus Omni-Apex reference implementation)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+# Zero third-party dependencies by contract. Standard library + sqlite3 only.
+# The v0.2.0 Oracle model gateway is deliberately built on the stdlib (urllib),
+# so it introduces NO external dependency to pin. The remote model is treated
+# as untrusted and every proposal re-enters Aegis. See docs/BOUNDARY_CONTRACT.md.
+dependencies = []
+
+[project.scripts]
+acadiar = "acadiar.__main__:main"
+acadiar-vault-inject = "acadiar.galactic.vault_inject:main"
+acadiar-galactic-consensus = "acadiar.galactic.cli:main"
+acadiar-mini-lab = "acadiar.mini_lab.cli:main"
+acadiar-deep-logic = "acadiar.runtime.deep_logic_orchestration_cli:main"
+acadiar-external-stress = "acadiar.runtime.external_stress_gauntlet_cli:main"
+acadiar-public-gaps = "acadiar.runtime.public_usage_gap_closure_cli:main"
+acadiar-titan-call = "acadiar.runtime.titan_call_cli:main"
+acadiar-drone-deploy = "acadiar.runtime.drone_deploy_cli:main"
+acadiar-attachment-blueprint = "acadiar.runtime.attachment_tool_blueprint_cli:main"
+acadiar-adaptive-learning = "acadiar.runtime.universal_adaptive_learning_cli:main"
+acadiar-programs = "acadiar.runtime.program_vicinity_voice_cli:main"
+acadiar-suit = "acadiar.runtime.suit_systems_cli:main"
+acadiar-antigravity = "acadiar.runtime.safe_antigravity_cli:main"
+acadiar-seal = "acadiar.runtime.high_altitude_vacuum_seal_cli:main"
+acadiar-transformer = "acadiar.transformer.cli:main"
+acadiar-chat = "acadiar.runtime.chat_cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["acadiar*"]
+
+[tool.acadiar.safety]
+safe_simulation_only = true
+sandbox_escape = false
+no_external_action = true
+
+[tool.acadiar.oracle]
+# Offline unless the operator sets ACADIAR_ORACLE_CONTRACT_ACK=1 plus a key and
+# endpoint. Output is evidence, never authority.
+offline_by_default = true
+transport = "stdlib-urllib"

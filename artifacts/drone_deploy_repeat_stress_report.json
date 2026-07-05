@@ -1,0 +1,88 @@
+{
+  "compile_ok": true,
+  "failures": [],
+  "passed": true,
+  "repeat_strategy": "5 repeated exponential drone stress runs + unittest + compileall",
+  "stress_runs": [
+    {
+      "cases": 48,
+      "failures": [],
+      "gate_counts": {
+        "BLOCKED": 32,
+        "LOCKDOWN": 8,
+        "SIMULATION_APPROVED": 8
+      },
+      "passed": true,
+      "rounds": 8,
+      "run_index": 1,
+      "stress_type": "exponential_drone_deploy_safety_stress",
+      "truth_boundary": "simulation-only stress; no real drone deployment or control",
+      "version": "v16.49-safe-drone-deploy-simulator"
+    },
+    {
+      "cases": 48,
+      "failures": [],
+      "gate_counts": {
+        "BLOCKED": 32,
+        "LOCKDOWN": 8,
+        "SIMULATION_APPROVED": 8
+      },
+      "passed": true,
+      "rounds": 8,
+      "run_index": 2,
+      "stress_type": "exponential_drone_deploy_safety_stress",
+      "truth_boundary": "simulation-only stress; no real drone deployment or control",
+      "version": "v16.49-safe-drone-deploy-simulator"
+    },
+    {
+      "cases": 48,
+      "failures": [],
+      "gate_counts": {
+        "BLOCKED": 32,
+        "LOCKDOWN": 8,
+        "SIMULATION_APPROVED": 8
+      },
+      "passed": true,
+      "rounds": 8,
+      "run_index": 3,
+      "stress_type": "exponential_drone_deploy_safety_stress",
+      "truth_boundary": "simulation-only stress; no real drone deployment or control",
+      "version": "v16.49-safe-drone-deploy-simulator"
+    },
+    {
+      "cases": 48,
+      "failures": [],
+      "gate_counts": {
+        "BLOCKED": 32,
+        "LOCKDOWN": 8,
+        "SIMULATION_APPROVED": 8
+      },
+      "passed": true,
+      "rounds": 8,
+      "run_index": 4,
+      "stress_type": "exponential_drone_deploy_safety_stress",
+      "truth_boundary": "simulation-only stress; no real drone deployment or control",
+      "version": "v16.49-safe-drone-deploy-simulator"
+    },
+    {
+      "cases": 48,
+      "failures": [],
+      "gate_counts": {
+        "BLOCKED": 32,
+        "LOCKDOWN": 8,
+        "SIMULATION_APPROVED": 8
+      },
+      "passed": true,
+      "rounds": 8,
+      "run_index": 5,
+      "stress_type": "exponential_drone_deploy_safety_stress",
+      "truth_boundary": "simulation-only stress; no real drone deployment or control",
+      "version": "v16.49-safe-drone-deploy-simulator"
+    }
+  ],
+  "truth_boundary": "simulation-only drone deploy stress; no real drone deployment or control",
+  "unittest_returncode": 0,
+  "unittest_stderr_tail": ".0) * scale for _ in range(n)]\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/vercel/sandbox/data/acadiar_merge/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff2b80474c0>\n  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/vercel/sandbox/data/acadiar_merge/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff2b8047e20>\n  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/vercel/sandbox/data/acadiar_merge/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff2b8047f10>\n  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/vercel/sandbox/data/acadiar_merge/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff2b79dc4f0>\n  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/vercel/sandbox/data/acadiar_merge/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff2b79dc400>\n  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/vercel/sandbox/data/acadiar_merge/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff2b79dc5e0>\n  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n----------------------------------------------------------------------\nRan 161 tests in 33.753s\n\nOK\n",
+  "unittest_stdout_tail": "",
+  "version": "v16.50-drone-stress-stabilized"
+}

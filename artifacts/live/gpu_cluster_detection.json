@@ -1,0 +1,9 @@
+{
+  "details": {
+    "error": "FileNotFoundError: [Errno 2] No such file or directory: 'nvidia-smi'",
+    "gpus": [],
+    "nvidia_smi_present": false
+  },
+  "generated_at": "2026-07-04T18:05:41.060120+00:00",
+  "status": "GPU_CLUSTER_NOT_AVAILABLE_ON_THIS_HOST"
+}

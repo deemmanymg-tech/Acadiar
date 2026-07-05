@@ -1,0 +1,19 @@
+{
+  "boundary": "public WMTS capabilities ingestion only; no satellite tasking/control",
+  "generated_at": "2026-07-04T18:05:41.057862+00:00",
+  "layer_mentions": 1,
+  "live_fetch": {
+    "byte_count": 45,
+    "content_type": "text/xml",
+    "error": null,
+    "fetched_at": "2026-07-04T18:05:41.057682+00:00",
+    "ok": true,
+    "sha256": "71aaa1b176ae125fabe9b266fb2f7ca903ea1fc98279ec67192f97f5cdb057d7",
+    "status_code": 200,
+    "url": "file:///tmp/tmphb9t7s_n/cap.xml"
+  },
+  "preview": "<Capabilities><Layer>A</Layer></Capabilities>",
+  "provider": "NASA_GIBS",
+  "tool": "PublicSatelliteLiveIngestor.ingest_nasa_gibs_capabilities",
+  "url": "file:///tmp/tmphb9t7s_n/cap.xml"
+}

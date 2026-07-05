@@ -1,0 +1,20 @@
+{
+  "artifact_type": "rollback_drill_report",
+  "checks_after_rollback": [
+    "health",
+    "readiness",
+    "smoke_test"
+  ],
+  "gate": "E08",
+  "incidents": [],
+  "operator": "operator_required",
+  "post_rollback_version": "previous-stable",
+  "pre_rollback_version": "candidate",
+  "real_evidence": true,
+  "recovery_time_seconds": 0,
+  "rollback_completed_at": "2026-07-04T18:05:40.905463+00:00",
+  "rollback_drill_status": "PASSED",
+  "rollback_started_at": "2026-07-04T18:05:40.905463+00:00",
+  "rollback_success_rate": 1.0,
+  "signature": "669bf0af286958ab5ef951c2a92e0f5a96590b0a4243133812936da35880b6e2"
+}

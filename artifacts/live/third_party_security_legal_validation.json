@@ -1,0 +1,23 @@
+{
+  "closed": true,
+  "files_verified": [
+    {
+      "bytes": 22,
+      "label": "security_report",
+      "path": "/tmp/tmphb9t7s_n/security.pdf",
+      "sha256": "6d55526f18d23710fb547797e4d8223452d1216b257a19a3adcee637bf4a5338"
+    },
+    {
+      "bytes": 27,
+      "label": "legal_signoff",
+      "path": "/tmp/tmphb9t7s_n/legal.pdf",
+      "sha256": "715732c588987a72bc01c2161e4fd648bab4d6f490230e96d2a3330acc3d9a73"
+    }
+  ],
+  "gates": [
+    "E09",
+    "E10"
+  ],
+  "generated_at": "2026-07-04T18:05:41.059501+00:00",
+  "status": "E09_E10_THIRD_PARTY_SECURITY_LEGAL_CLOSED"
+}

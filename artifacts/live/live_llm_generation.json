@@ -1,0 +1,11 @@
+{
+  "details": {
+    "endpoint_present": false,
+    "key_present": false,
+    "model": "default",
+    "text_preview": null
+  },
+  "generated_at": "2026-07-04T18:05:41.060673+00:00",
+  "live_verified": false,
+  "status": "LLM_ENDPOINT_OR_KEY_MISSING"
+}

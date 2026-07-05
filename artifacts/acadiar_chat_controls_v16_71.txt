@@ -1,0 +1,23 @@
+ACADIAR Unified Controls:
+- chat_enabled: ON — Master chat response switch.
+- galactic_consensus_default: ON — Use Galactic consensus as the default validation posture.
+- os_optimization_layer: ON — Use optimized OS pipeline primitives.
+- single_control_plane: ON — Route state/history/policy through the single control plane.
+- async_memory_writes: ON — Keep memory persistence non-blocking.
+- evidence_compaction: ON — Keep reversal receipts in the EventLedger instead of micro-files.
+- e07_live_provider_bridge: OFF LOCKED — Operator-local provider bridge; OFF until local heartbeat/key evidence exists.
+- e08_real_deployment_close: OFF LOCKED — Real deployment close switch; OFF until real staging/rollback evidence exists.
+- production_claim_lock: ON — Block public-production claims until all external gates close.
+- external_actions_enabled: OFF LOCKED — Allow external side-effect actions; OFF by default.
+- tool_execution_enabled: OFF LOCKED — Allow tool execution from chat control center; OFF by default.
+- voice_mode: ON — Use ACADIAR voice-pack style responses.
+- deep_logic_mode: OFF — Route ordinary prompts through deep-logic mode when suitable.
+- agent_stage_enabled: OFF LOCKED — Stage 4 agent runtime flag; OFF until control plane is stable.
+
+Commands:
+/control <name> on|off
+/on / /off
+/status
+/compact-evidence
+/html
+Normal chat messages still work here.

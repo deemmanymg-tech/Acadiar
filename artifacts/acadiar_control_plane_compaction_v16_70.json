@@ -1,0 +1,48 @@
+{
+  "compaction": {
+    "archive_path": "/vercel/sandbox/data/acadiar_merge/acadiar/.evidence/archives/legacy_reversals_20260703T230258Z.zip",
+    "corrupt_files": 0,
+    "events_appended": 13692,
+    "generated_at": "2026-07-03T23:03:03.875033+00:00",
+    "ledger_path": "/vercel/sandbox/data/acadiar_merge/acadiar/.evidence/event_ledger/events.jsonl",
+    "legacy_files_archived": 13692,
+    "legacy_files_seen": 13692,
+    "remaining_reversal_microfiles": 0,
+    "version": "v16.70-single-control-plane"
+  },
+  "state": {
+    "control_plane": "ACADIAR_SINGLE_CONTROL_PLANE",
+    "derived_views_policy": "JSON reports and logs are derived views; EventLedger/ExecutionGraph are authoritative.",
+    "event_count": 13693,
+    "event_ledger_path": "/vercel/sandbox/data/acadiar_merge/acadiar/.evidence/event_ledger/events.jsonl",
+    "execution_graph": {
+      "edges": {},
+      "nodes": {
+        "control-plane-compaction": {
+          "payload": {
+            "event_id": "8d88270832ae6882c6cc6445afd6ddd1",
+            "policy": {
+              "allowed": true,
+              "failures": [],
+              "policy": "single-control-plane-policy"
+            }
+          },
+          "state": "accepted",
+          "task_id": "control-plane-compaction",
+          "updated_at": "2026-07-03T23:03:03.894663+00:00"
+        }
+      }
+    },
+    "generated_at": "2026-07-03T23:03:03.894756+00:00",
+    "memory_records": 1,
+    "snapshot_path": "/vercel/sandbox/data/acadiar_merge/acadiar/.evidence/snapshots/ACADIAR_CONTROL_PLANE_STATE.json",
+    "truth_authorities": {
+      "checkpoints": "SnapshotSystem",
+      "enforcement": "PolicyEngine",
+      "history": "EventLedger",
+      "retrieval": "MemoryGraph index",
+      "runtime": "ExecutionGraph"
+    },
+    "version": "v16.70-single-control-plane"
+  }
+}

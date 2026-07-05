@@ -1,0 +1,139 @@
+{
+  "lost_from_filesystem": [],
+  "lost_in_prior_route_representation": [
+    "heart",
+    "mnemos",
+    "argus",
+    "daedalus",
+    "gauntlet",
+    "selfimprove",
+    "simulator",
+    "runtime_special_bodies",
+    "chat_voice"
+  ],
+  "model_lanes": [
+    "claude-fable-5",
+    "claude-sonnet-5",
+    "gpt-5.5",
+    "gpt-5.6-sol",
+    "deepseek-v4-pro",
+    "grok-build-0.1",
+    "grok-4.3",
+    "gemini-3.5-flash"
+  ],
+  "organs": {
+    "aegis": {
+      "fusion_position": "pre_model_and_post_model_gate",
+      "path": "acadiar/aegis/",
+      "role": "prompt-injection, permission, sandbox, protected-action gate",
+      "status": "present_and_fused"
+    },
+    "argus": {
+      "fusion_position": "read_before_touch_inspection",
+      "path": "acadiar/argus/",
+      "role": "read-only repository scanner and import graph",
+      "status": "present_and_fused"
+    },
+    "chat_voice": {
+      "fusion_position": "human_interface",
+      "path": "acadiar/runtime/chat.py + data/voice_pack/",
+      "role": "operator-facing chat and voice pack",
+      "status": "present_and_fused"
+    },
+    "control_plane": {
+      "fusion_position": "runtime_orchestrator",
+      "path": "acadiar/runtime/control_plane.py",
+      "role": "boot sequence, operating loop, integrated activation switch",
+      "status": "present_and_fused"
+    },
+    "core": {
+      "fusion_position": "foundation_before_everything",
+      "path": "acadiar/core/",
+      "role": "safety contract, configuration, invariants, shared types",
+      "status": "present_and_fused"
+    },
+    "daedalus": {
+      "fusion_position": "rollback_before_action",
+      "path": "acadiar/daedalus/",
+      "role": "reversal, rollback, fixture repair planning",
+      "status": "present_and_fused"
+    },
+    "external_evidence": {
+      "fusion_position": "public_claim_and_validation_gate",
+      "path": "acadiar/runtime/external_evidence_gates.py",
+      "role": "6 hard external validation evidence gates",
+      "status": "present_and_fused"
+    },
+    "gauntlet": {
+      "fusion_position": "red_team_verification",
+      "path": "acadiar/gauntlet/",
+      "role": "adversarial bypass tests and safety gauntlet",
+      "status": "present_and_fused"
+    },
+    "heart": {
+      "fusion_position": "claim_state_and_truth_boundary",
+      "path": "acadiar/heart/",
+      "role": "claims, verification state, continuity, promotion status",
+      "status": "present_and_fused"
+    },
+    "mnemos": {
+      "fusion_position": "receipt_and_replay_layer",
+      "path": "acadiar/mnemos/",
+      "role": "evidence store, receipts, replay, residual-risk ledger",
+      "status": "present_and_fused"
+    },
+    "oracle": {
+      "fusion_position": "provider_lane_adapter_boundary",
+      "path": "acadiar/oracle/",
+      "role": "untrusted model gateway/orchestrator; proposals only",
+      "status": "present_and_fused"
+    },
+    "runtime_special_bodies": {
+      "fusion_position": "specialized_guard_and_capability_bodies",
+      "path": "acadiar/runtime/*.py",
+      "role": "nullfield, source-law, authority-confusion, synthesis, telemetry, valuation, maturity, public mesh bodies",
+      "status": "present_and_fused"
+    },
+    "saas_release": {
+      "fusion_position": "product_release_candidate_gate",
+      "path": "acadiar/runtime/saas_release.py",
+      "role": "12 SaaS release gates and exponential readiness scoring",
+      "status": "present_and_fused"
+    },
+    "selfimprove": {
+      "fusion_position": "non_self_deploying_improvement_loop",
+      "path": "acadiar/runtime/selfimprove/",
+      "role": "proposal/validation/human-gated self-improvement loop",
+      "status": "present_and_fused"
+    },
+    "simulator": {
+      "fusion_position": "safe_test_environment",
+      "path": "acadiar/simulator.py and acadiar/simulator/",
+      "role": "simulation-only execution/testing surface",
+      "status": "present_and_fused"
+    }
+  },
+  "summary": "ACADIAR organs were not deleted by model fusion, but the first fusion route underrepresented several organs. This manifest routes every organ into the model-lane fusion.",
+  "truth": "No ACADIAR code organs were intentionally removed; missing issue was route/manifest integration, now restored.",
+  "version": "v16.36-full-acadiar-model-fusion",
+  "whole_fusion_stages": [
+    "operator_chat_or_api_intake",
+    "core_safety_contract_and_invariants",
+    "heart_claim_creation_and_truth_state",
+    "argus_read_before_touch_scan_if_code_or_repo_task",
+    "aegis_pre_model_gate",
+    "model_lane_proposals_only",
+    "oracle_untrusted_boundary",
+    "aegis_post_model_gate",
+    "source_law_and_authority_confusion_check",
+    "daedalus_reversal_and_rollback_plan",
+    "mnemos_receipt_evidence_and_replay_log",
+    "gauntlet_red_team_or_validation_harness_if_risky",
+    "selfimprove_validation_human_gate_if_patch",
+    "saas_release_gate_if_product_claim",
+    "external_evidence_gate_if_public_validation_claim",
+    "control_plane_runtime_execution_only_if_safe",
+    "telemetry_maturity_valuation_reporting",
+    "chat_voice_response_to_operator"
+  ]
+}

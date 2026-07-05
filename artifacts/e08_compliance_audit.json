@@ -1,0 +1,29 @@
+{
+  "audit_file": "/vercel/sandbox/data/acadiar_src/acadiar/artifacts/e08_compliance_audit.json",
+  "e08_closed": false,
+  "generated_at": "2026-07-04T18:05:41.035226+00:00",
+  "health_readiness_file": "/vercel/sandbox/data/acadiar_src/acadiar/artifacts/evidence_slots/E08_health_readiness_logs.json",
+  "manifest_file": "/vercel/sandbox/data/acadiar_src/acadiar/manifests/E08_deployment_runbook.json",
+  "missing_fields": [],
+  "notes": [
+    "E08 requires a passed health check, readiness check, and 100% rollback drill.",
+    "Mock rehearsal validates process-as-code but cannot close public-production E08.",
+    "No secrets are required for E08."
+  ],
+  "rollback_report_file": "/vercel/sandbox/data/acadiar_src/acadiar/artifacts/evidence_slots/E08_rollback_drill_report.json",
+  "rule_results": {
+    "deployment_signature_present": true,
+    "health_check_passed": true,
+    "mock_rehearsal_allowed": true,
+    "non_template_staging_url": false,
+    "operator_bound_real_close": false,
+    "operator_named": false,
+    "readiness_check_passed": true,
+    "real_evidence": false,
+    "required_fields_present": true,
+    "rollback_drill_passed": true,
+    "rollback_success_rate_100_percent": true
+  },
+  "status": "E08_PENDING_REAL_DEPLOYMENT_EVIDENCE",
+  "version": "v16.67-e08-compliance-manifest"
+}

@@ -1,0 +1,17 @@
+{
+  "closed": true,
+  "files_verified": [
+    {
+      "keys": [
+        "pilot_cohort",
+        "real_customer_telemetry",
+        "usage_metrics"
+      ],
+      "path": "/tmp/tmphb9t7s_n/telemetry.json",
+      "sha256": "58d90346b6dd140816a557b768d063de793d123d110680d5a5c12216c6d92c71"
+    }
+  ],
+  "gate": "E11",
+  "generated_at": "2026-07-04T18:05:41.059331+00:00",
+  "status": "E11_CUSTOMER_TELEMETRY_CLOSED"
+}

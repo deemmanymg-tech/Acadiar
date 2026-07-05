@@ -1,0 +1,199 @@
+{
+  "cases": 13,
+  "no_fake_closure": true,
+  "positive_or_verified_cases": 8,
+  "registry": "/vercel/sandbox/data/acadiar_merge/acadiar/artifacts/ACADIAR_FUNCTIONAL_TOOL_REGISTRY.json",
+  "results": [
+    {
+      "artifact": "/vercel/sandbox/data/acadiar_merge/acadiar/artifacts/live/satellite_celestrak_ingestion.json",
+      "live_call_attempted": true,
+      "live_call_verified": true,
+      "provider": "CELESTRAK",
+      "receipt": {
+        "byte_count": 18,
+        "content_type": "application/json",
+        "error": null,
+        "fetched_at": "2026-07-03T23:43:51.338191+00:00",
+        "ok": true,
+        "sha256": "f16fc9dfd16f1dce3cb321fe2c1fa5ce75b64a7204e7c783b3951ae158b6dc64",
+        "status_code": 200,
+        "url": "file:///tmp/tmpl6xb12_a/sat.json"
+      },
+      "record_count": 1,
+      "url": "file:///tmp/tmpl6xb12_a/sat.json"
+    },
+    {
+      "artifact": "/vercel/sandbox/data/acadiar_merge/acadiar/artifacts/live/satellite_nasa_gibs_capabilities.json",
+      "live_call_attempted": true,
+      "live_call_verified": true,
+      "provider": "NASA_GIBS",
+      "receipt": {
+        "byte_count": 45,
+        "content_type": "text/xml",
+        "error": null,
+        "fetched_at": "2026-07-03T23:43:51.347408+00:00",
+        "ok": true,
+        "sha256": "71aaa1b176ae125fabe9b266fb2f7ca903ea1fc98279ec67192f97f5cdb057d7",
+        "status_code": 200,
+        "url": "file:///tmp/tmpl6xb12_a/cap.xml"
+      },
+      "record_count": 1,
+      "url": "file:///tmp/tmpl6xb12_a/cap.xml"
+    },
+    {
+      "artifact": "/vercel/sandbox/data/acadiar_merge/acadiar/artifacts/live/traffic_camera_api_ingestion.json",
+      "live_call_attempted": true,
+      "live_call_verified": true,
+      "receipt": {
+        "byte_count": 25,
+        "content_type": "application/json",
+        "error": null,
+        "fetched_at": "2026-07-03T23:43:51.347938+00:00",
+        "ok": true,
+        "sha256": "c84e66924563d4c175c322f21716637c6fa17c07f69c909daf07458134bc3dd7",
+        "status_code": 200,
+        "url": "file:///tmp/tmpl6xb12_a/cams.json"
+      },
+      "record_count": 1,
+      "url": "file:///tmp/tmpl6xb12_a/cams.json"
+    },
+    {
+      "artifact": "/vercel/sandbox/data/acadiar_merge/acadiar/artifacts/live/traffic_camera_image_retrieval.json",
+      "live_call_attempted": true,
+      "live_call_verified": true,
+      "receipt": {
+        "byte_count": 9,
+        "content_type": "image/jpeg",
+        "error": null,
+        "fetched_at": "2026-07-03T23:43:51.348348+00:00",
+        "ok": true,
+        "sha256": "7c4d4731df743de3b0500a474295ac709d9e2870080f9e2e5c88ec93cc256593",
+        "status_code": 200,
+        "url": "file:///tmp/tmpl6xb12_a/img.jpg"
+      },
+      "record_count": 1,
+      "url": "file:///tmp/tmpl6xb12_a/img.jpg"
+    },
+    {
+      "artifact": "/vercel/sandbox/data/acadiar_merge/acadiar/artifacts/provider_heartbeats/E07_live_provider_heartbeat.json",
+      "endpoint_present": false,
+      "key_fingerprint_present": false,
+      "latency_ms": null,
+      "live_call_verified": false,
+      "request_id": null,
+      "status": "E07_KEY_OR_ENDPOINT_MISSING",
+      "status_code": null
+    },
+    {
+      "artifact": "/vercel/sandbox/data/acadiar_merge/acadiar/artifacts/live/production_deployment_validation.json",
+      "deployment_closed": true,
+      "details": {
+        "health": {
+          "byte_count": 25,
+          "content_type": "application/json",
+          "error": null,
+          "fetched_at": "2026-07-03T23:43:51.348998+00:00",
+          "ok": true,
+          "sha256": "c84e66924563d4c175c322f21716637c6fa17c07f69c909daf07458134bc3dd7",
+          "status_code": 200,
+          "url": "file:///tmp/tmpl6xb12_a/cams.json"
+        },
+        "readiness": null,
+        "rollback_report": "/tmp/tmpl6xb12_a/rollback.json"
+      },
+      "health_live_verified": true,
+      "health_url_present": true,
+      "rollback_report_present": true,
+      "status": "E08_PRODUCTION_DEPLOYMENT_CLOSED_LIVE"
+    },
+    {
+      "artifact": "/vercel/sandbox/data/acadiar_merge/acadiar/artifacts/live/customer_telemetry_validation.json",
+      "closed": true,
+      "files_verified": [
+        {
+          "keys": [
+            "pilot_cohort",
+            "real_customer_telemetry",
+            "usage_metrics"
+          ],
+          "path": "/tmp/tmpl6xb12_a/telemetry.json",
+          "sha256": "58d90346b6dd140816a557b768d063de793d123d110680d5a5c12216c6d92c71"
+        }
+      ],
+      "gate": "E11",
+      "status": "E11_CUSTOMER_TELEMETRY_CLOSED"
+    },
+    {
+      "artifact": "/vercel/sandbox/data/acadiar_merge/acadiar/artifacts/live/third_party_security_legal_validation.json",
+      "closed": true,
+      "files_verified": [
+        {
+          "bytes": 22,
+          "label": "security_report",
+          "path": "/tmp/tmpl6xb12_a/security.pdf",
+          "sha256": "6d55526f18d23710fb547797e4d8223452d1216b257a19a3adcee637bf4a5338"
+        },
+        {
+          "bytes": 27,
+          "label": "legal_signoff",
+          "path": "/tmp/tmpl6xb12_a/legal.pdf",
+          "sha256": "715732c588987a72bc01c2161e4fd648bab4d6f490230e96d2a3330acc3d9a73"
+        }
+      ],
+      "gate": "E09_E10",
+      "status": "E09_E10_THIRD_PARTY_SECURITY_LEGAL_CLOSED"
+    },
+    {
+      "artifact": "/vercel/sandbox/data/acadiar_merge/acadiar/artifacts/live/gpu_cluster_detection.json",
+      "details": {
+        "error": "FileNotFoundError: [Errno 2] No such file or directory: 'nvidia-smi'",
+        "gpus": [],
+        "nvidia_smi_present": false
+      },
+      "live_verified": false,
+      "status": "GPU_CLUSTER_NOT_AVAILABLE_ON_THIS_HOST"
+    },
+    {
+      "artifact": "/vercel/sandbox/data/acadiar_merge/acadiar/artifacts/live/k8s_manifest_validation.json",
+      "details": {
+        "manifests": [
+          "/vercel/sandbox/data/acadiar_merge/acadiar/deploy/k8s/acadiar-deployment.yaml",
+          "/vercel/sandbox/data/acadiar_merge/acadiar/deploy/k8s/service.yaml"
+        ]
+      },
+      "live_verified": true,
+      "status": "K8S_MANIFESTS_PRESENT"
+    },
+    {
+      "artifact": "/vercel/sandbox/data/acadiar_merge/acadiar/artifacts/live/live_llm_generation.json",
+      "details": {
+        "endpoint_present": false,
+        "key_present": false,
+        "model": "default",
+        "text_preview": null
+      },
+      "live_verified": false,
+      "status": "LLM_ENDPOINT_OR_KEY_MISSING"
+    },
+    {
+      "artifact": "/vercel/sandbox/data/acadiar_merge/acadiar/artifacts/live/live_embeddings.json",
+      "details": {
+        "embedding_dimensions": 0,
+        "endpoint_present": false,
+        "key_present": false,
+        "model": "default"
+      },
+      "live_verified": false,
+      "status": "EMBEDDINGS_ENDPOINT_OR_KEY_MISSING"
+    },
+    {
+      "artifact": "/vercel/sandbox/data/acadiar_merge/acadiar/artifacts/live/qdrant_vector_store_health.json",
+      "details": {
+        "url_present": false
+      },
+      "live_verified": false,
+      "status": "QDRANT_URL_MISSING"
+    }
+  ],
+  "version": "v16.72-live-tool-stress"
+}

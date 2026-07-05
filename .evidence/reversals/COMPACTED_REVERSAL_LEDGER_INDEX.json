@@ -1,0 +1,11 @@
+{
+  "archive_path": "/vercel/sandbox/data/acadiar_merge/acadiar/.evidence/archives/legacy_reversals_20260703T230258Z.zip",
+  "corrupt_files": 0,
+  "events_appended": 13692,
+  "generated_at": "2026-07-03T23:03:03.875033+00:00",
+  "ledger_path": "/vercel/sandbox/data/acadiar_merge/acadiar/.evidence/event_ledger/events.jsonl",
+  "legacy_files_archived": 13692,
+  "legacy_files_seen": 13692,
+  "remaining_reversal_microfiles": 0,
+  "version": "v16.70-single-control-plane"
+}

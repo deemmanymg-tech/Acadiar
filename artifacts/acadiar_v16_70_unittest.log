@@ -1,0 +1,91 @@
+/usr/lib64/python3.13/glob.py:451: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4ce6077880>
+  def select_wildcard(path, exists=False):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib64/python3.13/glob.py:451: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4ce60772e0>
+  def select_wildcard(path, exists=False):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib64/python3.13/glob.py:451: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4ce50a97b0>
+  def select_wildcard(path, exists=False):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib64/python3.13/glob.py:451: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4ce50a95d0>
+  def select_wildcard(path, exists=False):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib64/python3.13/glob.py:451: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4ce50a98a0>
+  def select_wildcard(path, exists=False):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib64/python3.13/glob.py:451: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4ce50a9300>
+  def select_wildcard(path, exists=False):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_merge/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4ce50a9300>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_merge/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4ce50a98a0>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_merge/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4ce50aad40>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_merge/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4ce50aae30>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_merge/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4ce50aaf20>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_merge/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4ce50aa5c0>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_merge/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4ce50ab010>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_merge/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4ce50ab4c0>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_merge/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4ce50ab5b0>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_merge/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4ce50ab880>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_merge/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4ce50ab970>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_merge/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4ce50aba60>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_merge/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4ce50ab6a0>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_merge/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4ce50abb50>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_merge/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4ce50abc40>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_merge/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4ce50abe20>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_merge/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4ce50abd30>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_merge/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4ce50abf10>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+----------------------------------------------------------------------
+Ran 214 tests in 34.684s
+
+OK
+!!! CONTRADICTION DETECTED: Triggering Galactic-Scale Re-Evaluation !!!
+!!! CONTRADICTION DETECTED: Triggering Galactic-Scale Re-Evaluation !!!
+--- Initiating Mini-Lab Readiness Audit ---
+Deployment Readiness: NO-GO
+--- Initiating Mini-Lab Readiness Audit ---
+Deployment Readiness: NO-GO
+!!! CONTRADICTION DETECTED: Triggering Galactic-Scale Re-Evaluation !!!
+!!! CONTRADICTION DETECTED: Triggering Galactic-Scale Re-Evaluation !!!
+--- Initiating Mini-Lab Readiness Audit ---
+Deployment Readiness: NO-GO
+Running Recursive Adversarial Mutation on: truth_anchor_verifier
+--- Initiating Mini-Lab Readiness Audit ---
+Deployment Readiness: NO-GO
+--- Initiating Mini-Lab Readiness Audit ---
+Deployment Readiness: NO-GO

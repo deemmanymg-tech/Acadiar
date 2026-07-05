@@ -1,0 +1,38 @@
+{
+  "saved_at": "2026-07-04T18:05:41.468552+00:00",
+  "state": {
+    "control_plane": "ACADIAR_SINGLE_CONTROL_PLANE",
+    "derived_views_policy": "JSON reports and logs are derived views; EventLedger/ExecutionGraph are authoritative.",
+    "event_count": 1,
+    "event_ledger_path": "/tmp/tmpb2r4rhsh/events.jsonl",
+    "execution_graph": {
+      "edges": {},
+      "nodes": {
+        "t2": {
+          "payload": {
+            "event_id": "7c6e00005a344557e5f0e1449e131aa5",
+            "policy": {
+              "allowed": true,
+              "failures": [],
+              "policy": "single-control-plane-policy"
+            }
+          },
+          "state": "accepted",
+          "task_id": "t2",
+          "updated_at": "2026-07-04T18:05:41.468452+00:00"
+        }
+      }
+    },
+    "generated_at": "2026-07-04T18:05:41.468505+00:00",
+    "memory_records": 1,
+    "truth_authorities": {
+      "checkpoints": "SnapshotSystem",
+      "enforcement": "PolicyEngine",
+      "history": "EventLedger",
+      "retrieval": "MemoryGraph index",
+      "runtime": "ExecutionGraph"
+    },
+    "version": "v16.70-single-control-plane"
+  },
+  "version": "v16.70-single-control-plane"
+}

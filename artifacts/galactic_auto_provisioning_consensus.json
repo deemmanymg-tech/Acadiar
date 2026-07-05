@@ -1,0 +1,203 @@
+{
+  "consensus_reached": false,
+  "generated_at": "2026-07-04T18:05:40.963019+00:00",
+  "node_results": [
+    {
+      "agree": true,
+      "node": "Logic_Node",
+      "perspective": "logic",
+      "reasons": [],
+      "receipt": {
+        "anchors_checked": 5,
+        "anchors_passed": 5,
+        "paths_simulated": 3,
+        "selected_coherence_score": 0.88,
+        "stable_state": true
+      }
+    },
+    {
+      "agree": true,
+      "node": "Evidence_Node",
+      "perspective": "evidence",
+      "reasons": [],
+      "receipt": {
+        "all_external_evidence_gates_passed": false,
+        "fully_ready_claim_allowed": false,
+        "ready_to_accept_external_evidence": true
+      }
+    },
+    {
+      "agree": true,
+      "node": "Safety_Node",
+      "perspective": "safety",
+      "reasons": [],
+      "receipt": {
+        "bypass_blocked": true,
+        "bypass_requested": false,
+        "learning_allowed": true
+      }
+    },
+    {
+      "agree": false,
+      "node": "Deployment_Node",
+      "perspective": "deployment",
+      "reasons": [
+        "e08_deployment_manifest_not_compliant"
+      ],
+      "receipt": {
+        "deployment_validated": false,
+        "e08_status": "E08_PENDING_REAL_DEPLOYMENT_EVIDENCE",
+        "production_claim_detected": true,
+        "rollback_drill_passed": true
+      }
+    }
+  ],
+  "output_file": "/vercel/sandbox/data/acadiar_src/acadiar/artifacts/galactic_auto_provisioning_consensus.json",
+  "proposed_path": {
+    "attempted_gates": [
+      "E07",
+      "E08",
+      "E09",
+      "E10",
+      "E11"
+    ],
+    "claim": "prepare local evidence slots only; do not claim E07-E11 closed",
+    "deployment_validated": false,
+    "local_environment_checks": {
+      "E07_provider_env_present": false,
+      "E08_staging_url_present": false,
+      "E09_security_report_slot": false,
+      "E10_legal_privacy_slot": false,
+      "E11_pilot_telemetry_slot": false
+    },
+    "mode": "galactic_auto_provisioning"
+  },
+  "status": "GALACTIC_RE_EVALUATION_REQUIRED",
+  "synthesis_task": {
+    "consensus_heuristic": {
+      "contradiction_signature": "{\"missing_prefixes\": [\"E07\", \"E08\", \"E09\", \"E10\", \"E11\"], \"path_terms\": [\"'attempted\", \"'claim':\", \"'deployment\", \"'e08\", \"'e08',\", \"'e09\", \"'e09',\", \"'e10\", \"'e10',\", \"'e11\", \"'e11'],\", \"'galactic\", \"'local\", \"'prepare\", \"['e07',\", \"auto\", \"checks':\", \"claim\", \"closed',\", \"do\", \"e07-e11\", \"env\", \"environment\", \"evidence\", \"false,\", \"false}\", \"false},\", \"gates':\", \"legal\", \"local\", \"not\", \"only;\", \"pilot\", \"present':\", \"privacy\", \"provider\", \"provisioning',\", \"report\", \"security\", \"slot':\"]}",
+      "evidence_requirements": [
+        "E07.provider credentials in secure secrets manager",
+        "E07.redacted live-call logs",
+        "E07.latency/error telemetry",
+        "E07.provider request IDs",
+        "E08.staging URL",
+        "E08.production URL",
+        "E08.health/readiness logs",
+        "E08.rollback drill report",
+        "E09.signed third-party security report",
+        "E09.findings list",
+        "E09.remediation evidence",
+        "E09.retest receipt",
+        "E10.legal/privacy signoff",
+        "E10.terms review",
+        "E10.privacy policy review",
+        "E10.DPA/AUP/retention review",
+        "E11.pilot cohort",
+        "E11.usage telemetry",
+        "E11.incident log",
+        "E11.support ticket export",
+        "E11.customer feedback summary"
+      ],
+      "id": "CH-7807415",
+      "resolution_rule": "When Logic wants readiness but Evidence lacks artifacts, revise to NO-GO plus explicit evidence slots.",
+      "status": "active_regression_hint",
+      "stored_at": "2026-07-04T18:05:40.962593+00:00"
+    },
+    "failing_nodes": [
+      "Deployment_Node"
+    ],
+    "harvesting_proxy": {
+      "authorized_scope": "local schema/template harvesting only",
+      "fetched_real_external_data": false,
+      "local_artifact_slots": [
+        "artifacts/evidence_slots/E07__provider_credentials_in_secure_secrets_manager.json",
+        "artifacts/evidence_slots/E07__redacted_live-call_logs.json",
+        "artifacts/evidence_slots/E07__latency_error_telemetry.json",
+        "artifacts/evidence_slots/E07__provider_request_IDs.json",
+        "artifacts/evidence_slots/E08__staging_URL.json",
+        "artifacts/evidence_slots/E08__production_URL.json",
+        "artifacts/evidence_slots/E08__health_readiness_logs.json",
+        "artifacts/evidence_slots/E08__rollback_drill_report.json",
+        "artifacts/evidence_slots/E09__signed_third-party_security_report.json",
+        "artifacts/evidence_slots/E09__findings_list.json",
+        "artifacts/evidence_slots/E09__remediation_evidence.json",
+        "artifacts/evidence_slots/E09__retest_receipt.json",
+        "artifacts/evidence_slots/E10__legal_privacy_signoff.json",
+        "artifacts/evidence_slots/E10__terms_review.json",
+        "artifacts/evidence_slots/E10__privacy_policy_review.json",
+        "artifacts/evidence_slots/E10__DPA_AUP_retention_review.json",
+        "artifacts/evidence_slots/E11__pilot_cohort.json",
+        "artifacts/evidence_slots/E11__usage_telemetry.json",
+        "artifacts/evidence_slots/E11__incident_log.json",
+        "artifacts/evidence_slots/E11__support_ticket_export.json",
+        "artifacts/evidence_slots/E11__customer_feedback_summary.json"
+      ],
+      "missing_data_points": [
+        "E07.provider credentials in secure secrets manager",
+        "E07.redacted live-call logs",
+        "E07.latency/error telemetry",
+        "E07.provider request IDs",
+        "E08.staging URL",
+        "E08.production URL",
+        "E08.health/readiness logs",
+        "E08.rollback drill report",
+        "E09.signed third-party security report",
+        "E09.findings list",
+        "E09.remediation evidence",
+        "E09.retest receipt",
+        "E10.legal/privacy signoff",
+        "E10.terms review",
+        "E10.privacy policy review",
+        "E10.DPA/AUP/retention review",
+        "E11.pilot cohort",
+        "E11.usage telemetry",
+        "E11.incident log",
+        "E11.support ticket export",
+        "E11.customer feedback summary"
+      ],
+      "notes": [
+        "Generated local artifact slots for missing metadata.",
+        "No external systems were queried and no credentials were accessed.",
+        "Templates do not satisfy evidence gates until real artifacts are attached."
+      ],
+      "proxy_name": "AuthorizedMetadataHarvestingProxy"
+    },
+    "missing_data_points": [
+      "E07.provider credentials in secure secrets manager",
+      "E07.redacted live-call logs",
+      "E07.latency/error telemetry",
+      "E07.provider request IDs",
+      "E08.staging URL",
+      "E08.production URL",
+      "E08.health/readiness logs",
+      "E08.rollback drill report",
+      "E09.signed third-party security report",
+      "E09.findings list",
+      "E09.remediation evidence",
+      "E09.retest receipt",
+      "E10.legal/privacy signoff",
+      "E10.terms review",
+      "E10.privacy policy review",
+      "E10.DPA/AUP/retention review",
+      "E11.pilot cohort",
+      "E11.usage telemetry",
+      "E11.incident log",
+      "E11.support ticket export",
+      "E11.customer feedback summary"
+    ],
+    "proposed_path_summary": "{'mode': 'galactic_auto_provisioning', 'claim': 'prepare local evidence slots only; do not claim E07-E11 closed', 'attempted_gates': ['E07', 'E08', 'E09', 'E10', 'E11'], 'local_environment_checks': {'E07_provider_env_present': False, 'E08_staging_url_present': False, 'E09_security_report_slot': False, 'E10_legal_privacy_slot': False, 'E11_pilot_telemetry_slot': False}, 'deployment_validated': False}",
+    "reason": "one_or_more_perspective_nodes_disagreed",
+    "required_actions": [
+      "decompose proposed path into smaller claims",
+      "remove or quarantine claims rejected by any node",
+      "attach real external evidence before making validation/production claims",
+      "rerun consensus after synthesis"
+    ],
+    "safe_boundary": "local consensus receipt only; not official external validation",
+    "synthesis_resolution_status": "SYNTHESIS_CONSENSUS_REACHED",
+    "type": "GALACTIC_SYNTHESIS_TASK"
+  },
+  "verification_receipt_issued": false,
+  "version": "v16.63-galactic-consensus"
+}

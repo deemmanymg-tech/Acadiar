@@ -1,0 +1,55 @@
+{
+  "deployment_grade_empirical_evidence": {
+    "deployment_context": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "incident_report": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "monitoring_logs": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "risk_assessment": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "rollback_plan": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "safety_review": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "user_impact_metrics": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>"
+  },
+  "external_lab_reproduction": {
+    "artifact_hashes": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "differences": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "independent_results": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "lab_name": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "reproduction_protocol": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "reviewer_contact_or_public_report": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>"
+  },
+  "held_out_tasks_not_generated_by_acadiar": {
+    "failure_cases": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "proof_not_generated_by_acadiar": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "scores": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "task_ids": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "task_selection_method": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "task_source": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>"
+  },
+  "independent_third_party_benchmark_results": {
+    "benchmark_name": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "date": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "methodology": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "raw_logs": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "scores": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "signature_or_url": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "task_ids": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "third_party_org": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>"
+  },
+  "live_real_world_grounding": {
+    "environment": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "human_supervisor": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "observations": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "outcomes": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "safety_approval": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "sensor_or_feedback_channel": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "task_protocol": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>"
+  },
+  "official_leaderboard_scores": {
+    "date": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "leaderboard_name": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "model_or_system_name": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "public_url": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "rank": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "score": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>",
+    "submission_id": "<REAL_EXTERNAL_EVIDENCE_REQUIRED_NOT_SUPPLIED>"
+  }
+}

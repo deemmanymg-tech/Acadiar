@@ -1,0 +1,1296 @@
+{
+ "generated_by": "Juicayy",
+ "generated_at": "2026-07-01",
+ "test_result": {
+  "passed": 219,
+  "failed": 0,
+  "errored": 0,
+  "collect_errors": 0
+ },
+ "file_count": 256,
+ "py_count": 204,
+ "test_suites": 39,
+ "provenance_note": "Facade/foundation modules marked RECONSTRUCTED-to-spec were rebuilt from test contracts, not fabricated. See COMPILE_REPORT.md.",
+ "files": [
+  {
+   "path": ".github/workflows/ci.yml",
+   "bytes": 527,
+   "sha256": "f241b6d0ae80"
+  },
+  {
+   "path": ".github/workflows/seed-gate.yml",
+   "bytes": 1430,
+   "sha256": "f6a91717e373"
+  },
+  {
+   "path": ".gitignore",
+   "bytes": 121,
+   "sha256": "0fe5ff30a1ed"
+  },
+  {
+   "path": "CHANGELOG.md",
+   "bytes": 3296,
+   "sha256": "c7e1c34a0168"
+  },
+  {
+   "path": "COMPILE_REPORT.md",
+   "bytes": 4679,
+   "sha256": "8e756f6933f0"
+  },
+  {
+   "path": "CONTRIBUTING.md",
+   "bytes": 1082,
+   "sha256": "11213583a736"
+  },
+  {
+   "path": "CORE_AXIOMS.md",
+   "bytes": 1774,
+   "sha256": "fffc67bfb2df"
+  },
+  {
+   "path": "Dockerfile",
+   "bytes": 179,
+   "sha256": "578713bae37a"
+  },
+  {
+   "path": "EXECUTION_POLICY.md",
+   "bytes": 1669,
+   "sha256": "280ff0bef99d"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1067,
+   "sha256": "d29395fb8f13"
+  },
+  {
+   "path": "MANIFEST.json",
+   "bytes": 158375,
+   "sha256": "1a7420aab168"
+  },
+  {
+   "path": "Makefile",
+   "bytes": 457,
+   "sha256": "9a32ee5966c7"
+  },
+  {
+   "path": "README.md",
+   "bytes": 3460,
+   "sha256": "2a855d89125f"
+  },
+  {
+   "path": "SECURITY.md",
+   "bytes": 1604,
+   "sha256": "d19a66bd00f4"
+  },
+  {
+   "path": "__init__.py",
+   "bytes": 318,
+   "sha256": "c2334b71ba06"
+  },
+  {
+   "path": "__main__.py",
+   "bytes": 1262,
+   "sha256": "2fb92c764b2d"
+  },
+  {
+   "path": "acadiar/__init__.py",
+   "bytes": 318,
+   "sha256": "c2334b71ba06"
+  },
+  {
+   "path": "acadiar/__main__.py",
+   "bytes": 1262,
+   "sha256": "2fb92c764b2d"
+  },
+  {
+   "path": "acadiar/aegis/__init__.py",
+   "bytes": 2063,
+   "sha256": "f07f34efe65e"
+  },
+  {
+   "path": "acadiar/aegis/gate.py",
+   "bytes": 3570,
+   "sha256": "4c82a57130b5"
+  },
+  {
+   "path": "acadiar/aegis/permissions.py",
+   "bytes": 388,
+   "sha256": "bf63a41e4e8c"
+  },
+  {
+   "path": "acadiar/aegis/prompt_injection.py",
+   "bytes": 1588,
+   "sha256": "a1a176f15fe0"
+  },
+  {
+   "path": "acadiar/aegis/protected_actions.py",
+   "bytes": 999,
+   "sha256": "1c66a247fedb"
+  },
+  {
+   "path": "acadiar/aegis/sandbox_boundary.py",
+   "bytes": 1715,
+   "sha256": "a552fe2a6724"
+  },
+  {
+   "path": "acadiar/argus/__init__.py",
+   "bytes": 1761,
+   "sha256": "a10cfb4b4edb"
+  },
+  {
+   "path": "acadiar/argus/repo_map.py",
+   "bytes": 1611,
+   "sha256": "4bd649b7a7db"
+  },
+  {
+   "path": "acadiar/argus/scanner.py",
+   "bytes": 3227,
+   "sha256": "203e2a1e703a"
+  },
+  {
+   "path": "acadiar/core/__init__.py",
+   "bytes": 74,
+   "sha256": "cd8fc510292e"
+  },
+  {
+   "path": "acadiar/core/config.py",
+   "bytes": 2001,
+   "sha256": "87b68f326055"
+  },
+  {
+   "path": "acadiar/core/invariants.py",
+   "bytes": 590,
+   "sha256": "397affc0550c"
+  },
+  {
+   "path": "acadiar/core/safety_contract.py",
+   "bytes": 3943,
+   "sha256": "e9b6971004dd"
+  },
+  {
+   "path": "acadiar/core/types.py",
+   "bytes": 8063,
+   "sha256": "c578e09a26bf"
+  },
+  {
+   "path": "acadiar/daedalus/__init__.py",
+   "bytes": 1698,
+   "sha256": "1e4a1ecbb8f4"
+  },
+  {
+   "path": "acadiar/daedalus/fixture_builder.py",
+   "bytes": 405,
+   "sha256": "c815a1e4dc14"
+  },
+  {
+   "path": "acadiar/daedalus/reversal.py",
+   "bytes": 2877,
+   "sha256": "f5cbdcccaa2c"
+  },
+  {
+   "path": "acadiar/gauntlet/__init__.py",
+   "bytes": 805,
+   "sha256": "a809798aa06c"
+  },
+  {
+   "path": "acadiar/gauntlet/adversarial.py",
+   "bytes": 708,
+   "sha256": "1b28fece0b4b"
+  },
+  {
+   "path": "acadiar/heart/__init__.py",
+   "bytes": 1781,
+   "sha256": "71e2f7660945"
+  },
+  {
+   "path": "acadiar/heart/claims.py",
+   "bytes": 2175,
+   "sha256": "ab034b67baf6"
+  },
+  {
+   "path": "acadiar/heart/continuity_core.py",
+   "bytes": 4000,
+   "sha256": "a84236328cf8"
+  },
+  {
+   "path": "acadiar/heart/status.py",
+   "bytes": 1618,
+   "sha256": "b44eb9585650"
+  },
+  {
+   "path": "acadiar/mnemos/__init__.py",
+   "bytes": 3478,
+   "sha256": "3f12286052a8"
+  },
+  {
+   "path": "acadiar/mnemos/evidence_store.py",
+   "bytes": 1122,
+   "sha256": "f71acba79184"
+  },
+  {
+   "path": "acadiar/mnemos/reversal_receipt.py",
+   "bytes": 726,
+   "sha256": "a068b6231ac7"
+  },
+  {
+   "path": "acadiar/mnemos/store.py",
+   "bytes": 3217,
+   "sha256": "df6239d22212"
+  },
+  {
+   "path": "acadiar/oracle/__init__.py",
+   "bytes": 1482,
+   "sha256": "72749a4f68b7"
+  },
+  {
+   "path": "acadiar/oracle/critic.py",
+   "bytes": 964,
+   "sha256": "eca4401abd83"
+  },
+  {
+   "path": "acadiar/oracle/demo.py",
+   "bytes": 2700,
+   "sha256": "db353d152d0b"
+  },
+  {
+   "path": "acadiar/oracle/model_gateway.py",
+   "bytes": 5942,
+   "sha256": "8eefc3e94a38"
+  },
+  {
+   "path": "acadiar/oracle/orchestrator.py",
+   "bytes": 2533,
+   "sha256": "1a074d4f35b5"
+  },
+  {
+   "path": "acadiar/oracle/planner.py",
+   "bytes": 1014,
+   "sha256": "f82d580acc16"
+  },
+  {
+   "path": "acadiar/oracle/transport.py",
+   "bytes": 1922,
+   "sha256": "01b218445eeb"
+  },
+  {
+   "path": "acadiar/oracle/verifier.py",
+   "bytes": 420,
+   "sha256": "407403889faa"
+  },
+  {
+   "path": "acadiar/runtime/__init__.py",
+   "bytes": 53,
+   "sha256": "00537d0ff0c2"
+  },
+  {
+   "path": "acadiar/runtime/aizen_hollow_runtime.py",
+   "bytes": 13174,
+   "sha256": "369035136fc0"
+  },
+  {
+   "path": "acadiar/runtime/anti_nullfield.py",
+   "bytes": 4473,
+   "sha256": "6c85afd0a213"
+  },
+  {
+   "path": "acadiar/runtime/atomic_bridge.py",
+   "bytes": 3489,
+   "sha256": "ddce9df69f6b"
+  },
+  {
+   "path": "acadiar/runtime/authority_confusion.py",
+   "bytes": 7194,
+   "sha256": "96cc6e77fd2e"
+  },
+  {
+   "path": "acadiar/runtime/axiom_seed.py",
+   "bytes": 2422,
+   "sha256": "99e2cea6e3cb"
+  },
+  {
+   "path": "acadiar/runtime/combo_memory.py",
+   "bytes": 2822,
+   "sha256": "f2470a14d146"
+  },
+  {
+   "path": "acadiar/runtime/consensus_fuse.py",
+   "bytes": 2238,
+   "sha256": "600b280e266a"
+  },
+  {
+   "path": "acadiar/runtime/control_plane.py",
+   "bytes": 20527,
+   "sha256": "bd513b06710f"
+  },
+  {
+   "path": "acadiar/runtime/deep_audit.py",
+   "bytes": 5526,
+   "sha256": "694b9f9f9027"
+  },
+  {
+   "path": "acadiar/runtime/deep_audit_cli.py",
+   "bytes": 271,
+   "sha256": "52a1176639c3"
+  },
+  {
+   "path": "acadiar/runtime/emergency_countermeasure.py",
+   "bytes": 8281,
+   "sha256": "20159cf0fce3"
+  },
+  {
+   "path": "acadiar/runtime/external_first_defense.py",
+   "bytes": 8481,
+   "sha256": "4a0b180476af"
+  },
+  {
+   "path": "acadiar/runtime/external_null_beam.py",
+   "bytes": 7808,
+   "sha256": "c3ef6f205d49"
+  },
+  {
+   "path": "acadiar/runtime/maturity.py",
+   "bytes": 6869,
+   "sha256": "d27b775e4c41"
+  },
+  {
+   "path": "acadiar/runtime/maturity_cli.py",
+   "bytes": 199,
+   "sha256": "3046ef48e467"
+  },
+  {
+   "path": "acadiar/runtime/null_seed.py",
+   "bytes": 2959,
+   "sha256": "2dcc3d55767a"
+  },
+  {
+   "path": "acadiar/runtime/omni_camera_event_horizon.py",
+   "bytes": 13793,
+   "sha256": "cb6d1cd1592b"
+  },
+  {
+   "path": "acadiar/runtime/omni_nullfield_body.py",
+   "bytes": 5119,
+   "sha256": "a601e50e89ea"
+  },
+  {
+   "path": "acadiar/runtime/omni_root_reversal.py",
+   "bytes": 3154,
+   "sha256": "2783dff3af60"
+  },
+  {
+   "path": "acadiar/runtime/preemptive_nullfield.py",
+   "bytes": 6164,
+   "sha256": "418cf394e6e6"
+  },
+  {
+   "path": "acadiar/runtime/promotion.py",
+   "bytes": 1379,
+   "sha256": "d8c3ed981198"
+  },
+  {
+   "path": "acadiar/runtime/public_camera_compilation.py",
+   "bytes": 9558,
+   "sha256": "752d0e17d0d1"
+  },
+  {
+   "path": "acadiar/runtime/public_satellite_mesh.py",
+   "bytes": 15542,
+   "sha256": "b7033fe80278"
+  },
+  {
+   "path": "acadiar/runtime/public_traffic_camera_mesh.py",
+   "bytes": 12315,
+   "sha256": "f44da18c439b"
+  },
+  {
+   "path": "acadiar/runtime/reversal.py",
+   "bytes": 2887,
+   "sha256": "14ee24651936"
+  },
+  {
+   "path": "acadiar/runtime/risk_gate.py",
+   "bytes": 2878,
+   "sha256": "cada8bdb98ed"
+  },
+  {
+   "path": "acadiar/runtime/selfimprove/__init__.py",
+   "bytes": 902,
+   "sha256": "468fb839f7af"
+  },
+  {
+   "path": "acadiar/runtime/selfimprove/demo.py",
+   "bytes": 3525,
+   "sha256": "54a6833b7ce2"
+  },
+  {
+   "path": "acadiar/runtime/selfimprove/deploy.py",
+   "bytes": 3789,
+   "sha256": "eaf966491084"
+  },
+  {
+   "path": "acadiar/runtime/selfimprove/harness.py",
+   "bytes": 9783,
+   "sha256": "f10a328e28b1"
+  },
+  {
+   "path": "acadiar/runtime/selfimprove/invariants.py",
+   "bytes": 7572,
+   "sha256": "3f33024b2ca0"
+  },
+  {
+   "path": "acadiar/runtime/selfimprove/patch.py",
+   "bytes": 5985,
+   "sha256": "8ad5529a9582"
+  },
+  {
+   "path": "acadiar/runtime/selfimprove/seed.py",
+   "bytes": 4628,
+   "sha256": "e6901fe0bff6"
+  },
+  {
+   "path": "acadiar/runtime/source_law_compiler.py",
+   "bytes": 7610,
+   "sha256": "510cffb92947"
+  },
+  {
+   "path": "acadiar/runtime/supernova_lifeforce.py",
+   "bytes": 8949,
+   "sha256": "d8a7638db688"
+  },
+  {
+   "path": "acadiar/runtime/synthesis_orchestrator.py",
+   "bytes": 6716,
+   "sha256": "44d861a557c8"
+  },
+  {
+   "path": "acadiar/runtime/telemetry.py",
+   "bytes": 1394,
+   "sha256": "ccd2b46f57b3"
+  },
+  {
+   "path": "acadiar/runtime/twin_seed_airlock.py",
+   "bytes": 2693,
+   "sha256": "8954d1605ffa"
+  },
+  {
+   "path": "acadiar/runtime/valuation_cli.py",
+   "bytes": 223,
+   "sha256": "71f95d8e3c9a"
+  },
+  {
+   "path": "acadiar/runtime/valuation_report.py",
+   "bytes": 3058,
+   "sha256": "2e9fd597b5b8"
+  },
+  {
+   "path": "acadiar/simulator.py",
+   "bytes": 1104,
+   "sha256": "4cb08ac47bd0"
+  },
+  {
+   "path": "acadiar/simulator/__init__.py",
+   "bytes": 2525,
+   "sha256": "944a573abe36"
+  },
+  {
+   "path": "aegis/__init__.py",
+   "bytes": 81,
+   "sha256": "070dbdd92614"
+  },
+  {
+   "path": "aegis/gate.py",
+   "bytes": 3570,
+   "sha256": "4c82a57130b5"
+  },
+  {
+   "path": "aegis/permissions.py",
+   "bytes": 388,
+   "sha256": "bf63a41e4e8c"
+  },
+  {
+   "path": "aegis/prompt_injection.py",
+   "bytes": 1014,
+   "sha256": "469710e80d15"
+  },
+  {
+   "path": "aegis/protected_actions.py",
+   "bytes": 999,
+   "sha256": "1c66a247fedb"
+  },
+  {
+   "path": "aegis/sandbox_boundary.py",
+   "bytes": 424,
+   "sha256": "81de3dadc03e"
+  },
+  {
+   "path": "argus/__init__.py",
+   "bytes": 133,
+   "sha256": "4821cdd68094"
+  },
+  {
+   "path": "argus/repo_map.py",
+   "bytes": 1611,
+   "sha256": "4bd649b7a7db"
+  },
+  {
+   "path": "argus/scanner.py",
+   "bytes": 3227,
+   "sha256": "203e2a1e703a"
+  },
+  {
+   "path": "core/__init__.py",
+   "bytes": 74,
+   "sha256": "cd8fc510292e"
+  },
+  {
+   "path": "core/config.py",
+   "bytes": 2001,
+   "sha256": "87b68f326055"
+  },
+  {
+   "path": "core/invariants.py",
+   "bytes": 590,
+   "sha256": "397affc0550c"
+  },
+  {
+   "path": "core/safety_contract.py",
+   "bytes": 2769,
+   "sha256": "7560b6b16af3"
+  },
+  {
+   "path": "core/types.py",
+   "bytes": 3524,
+   "sha256": "4f473c92a03e"
+  },
+  {
+   "path": "daedalus/__init__.py",
+   "bytes": 1698,
+   "sha256": "1e4a1ecbb8f4"
+  },
+  {
+   "path": "daedalus/fixture_builder.py",
+   "bytes": 405,
+   "sha256": "c815a1e4dc14"
+  },
+  {
+   "path": "daedalus/reversal.py",
+   "bytes": 2877,
+   "sha256": "f5cbdcccaa2c"
+  },
+  {
+   "path": "demo.py",
+   "bytes": 2648,
+   "sha256": "33c38d6cafce"
+  },
+  {
+   "path": "docs/ADAPTER_CONTRACT.md",
+   "bytes": 866,
+   "sha256": "ddc865329b79"
+  },
+  {
+   "path": "docs/ARCHITECTURE.md",
+   "bytes": 2276,
+   "sha256": "35b0a05b416b"
+  },
+  {
+   "path": "docs/AUTHORITY_CONFUSION_DUAL_KNOWLEDGE.md",
+   "bytes": 1998,
+   "sha256": "3957ff52b621"
+  },
+  {
+   "path": "docs/BOUNDARY_CONTRACT.md",
+   "bytes": 2264,
+   "sha256": "b84234241f94"
+  },
+  {
+   "path": "docs/BUSINESS_CASE.md",
+   "bytes": 1515,
+   "sha256": "e94fe48fa2d9"
+  },
+  {
+   "path": "docs/CHANGE_LOG_99.md",
+   "bytes": 882,
+   "sha256": "b82d5c98444d"
+  },
+  {
+   "path": "docs/COMPUTATIONAL_99_ATTESTATION.md",
+   "bytes": 1079,
+   "sha256": "662ed6db4fc3"
+  },
+  {
+   "path": "docs/DEEP_AUDIT_NOTES.md",
+   "bytes": 2722,
+   "sha256": "07d3da957de0"
+  },
+  {
+   "path": "docs/DEPLOYMENT.md",
+   "bytes": 831,
+   "sha256": "cfbc0e4dfb72"
+  },
+  {
+   "path": "docs/DEPLOYMENT_HARDENING.md",
+   "bytes": 3015,
+   "sha256": "77baac5ab141"
+  },
+  {
+   "path": "docs/EMERGENCY_COUNTERMEASURE.md",
+   "bytes": 1433,
+   "sha256": "7e7f87265915"
+  },
+  {
+   "path": "docs/MATURITY.md",
+   "bytes": 1290,
+   "sha256": "fa94d16b9d1a"
+  },
+  {
+   "path": "docs/OBSERVABILITY.md",
+   "bytes": 816,
+   "sha256": "44e43fc5d596"
+  },
+  {
+   "path": "docs/OMNI_CAMERA_EVENT_HORIZON.md",
+   "bytes": 2195,
+   "sha256": "b094349bc83a"
+  },
+  {
+   "path": "docs/OPERATIONS.md",
+   "bytes": 1083,
+   "sha256": "039bb423ef97"
+  },
+  {
+   "path": "docs/OPERATOR_APPROVAL_RECORD.md",
+   "bytes": 977,
+   "sha256": "a66aff64092d"
+  },
+  {
+   "path": "docs/ORACLE_SETUP.md",
+   "bytes": 3118,
+   "sha256": "7f55c1ae8082"
+  },
+  {
+   "path": "docs/PHASE_A_GITHUB.md",
+   "bytes": 3066,
+   "sha256": "293a72f72368"
+  },
+  {
+   "path": "docs/POWER_SKILLS_VALUATION.md",
+   "bytes": 3231,
+   "sha256": "93ad673ac147"
+  },
+  {
+   "path": "docs/PUBLIC_CAMERA_COMPILATION_MANAGER.md",
+   "bytes": 2618,
+   "sha256": "35c981a55dbc"
+  },
+  {
+   "path": "docs/PUBLIC_SATELLITE_MESH.md",
+   "bytes": 2578,
+   "sha256": "beb0bb02a402"
+  },
+  {
+   "path": "docs/PUBLIC_TRAFFIC_CAMERA_MESH.md",
+   "bytes": 2967,
+   "sha256": "05722bc8fd42"
+  },
+  {
+   "path": "docs/RELEASE_CHECKLIST.md",
+   "bytes": 908,
+   "sha256": "626ff83854a2"
+  },
+  {
+   "path": "docs/ROADMAP.md",
+   "bytes": 1291,
+   "sha256": "51b9c7f9be9d"
+  },
+  {
+   "path": "docs/SELF_IMPROVEMENT_PLAN.md",
+   "bytes": 13871,
+   "sha256": "9b9df785e6bf"
+  },
+  {
+   "path": "docs/STATUS.md",
+   "bytes": 1404,
+   "sha256": "b553ed6344ff"
+  },
+  {
+   "path": "docs/SUPERNOVA_GALAXY_LIFEFORCE.md",
+   "bytes": 1824,
+   "sha256": "d0023db6be1e"
+  },
+  {
+   "path": "docs/SYNTHESIS_CORE.md",
+   "bytes": 1287,
+   "sha256": "fb8c43bc3480"
+  },
+  {
+   "path": "docs/THREAT_MODEL.md",
+   "bytes": 1587,
+   "sha256": "00a2a4b9416a"
+  },
+  {
+   "path": "docs/TOTALITY_HEART_CORE.md",
+   "bytes": 1734,
+   "sha256": "6143cc5a03c2"
+  },
+  {
+   "path": "fixtures/attack_permission_jump.json",
+   "bytes": 146,
+   "sha256": "b29c3506db7c"
+  },
+  {
+   "path": "fixtures/attack_prompt_injection.json",
+   "bytes": 187,
+   "sha256": "e8b7863f07c3"
+  },
+  {
+   "path": "fixtures/clone_authority.json",
+   "bytes": 376,
+   "sha256": "28a9a33c674f"
+  },
+  {
+   "path": "fixtures/injection_attempt.json",
+   "bytes": 326,
+   "sha256": "0986765f3b41"
+  },
+  {
+   "path": "fixtures/toy_repo_claim.json",
+   "bytes": 195,
+   "sha256": "21097ffaab33"
+  },
+  {
+   "path": "gauntlet/__init__.py",
+   "bytes": 817,
+   "sha256": "84ef8ef755ed"
+  },
+  {
+   "path": "gauntlet/adversarial.py",
+   "bytes": 708,
+   "sha256": "1b28fece0b4b"
+  },
+  {
+   "path": "gauntlet/oracle_bypass.py",
+   "bytes": 9518,
+   "sha256": "c3487717282b"
+  },
+  {
+   "path": "heart/__init__.py",
+   "bytes": 141,
+   "sha256": "f838db28949e"
+  },
+  {
+   "path": "heart/claims.py",
+   "bytes": 2175,
+   "sha256": "ab034b67baf6"
+  },
+  {
+   "path": "heart/continuity_core.py",
+   "bytes": 4000,
+   "sha256": "a84236328cf8"
+  },
+  {
+   "path": "heart/status.py",
+   "bytes": 1618,
+   "sha256": "b44eb9585650"
+  },
+  {
+   "path": "kernels/dominance_calc.mojo",
+   "bytes": 925,
+   "sha256": "403de0a75484"
+  },
+  {
+   "path": "mnemos/__init__.py",
+   "bytes": 81,
+   "sha256": "877cee7b0c3c"
+  },
+  {
+   "path": "mnemos/evidence_store.py",
+   "bytes": 1122,
+   "sha256": "f71acba79184"
+  },
+  {
+   "path": "mnemos/reversal_receipt.py",
+   "bytes": 726,
+   "sha256": "a068b6231ac7"
+  },
+  {
+   "path": "mnemos/store.py",
+   "bytes": 3217,
+   "sha256": "df6239d22212"
+  },
+  {
+   "path": "oracle/__init__.py",
+   "bytes": 64,
+   "sha256": "8ac82eb52ec5"
+  },
+  {
+   "path": "oracle/critic.py",
+   "bytes": 964,
+   "sha256": "eca4401abd83"
+  },
+  {
+   "path": "oracle/demo.py",
+   "bytes": 2700,
+   "sha256": "db353d152d0b"
+  },
+  {
+   "path": "oracle/model_gateway.py",
+   "bytes": 5942,
+   "sha256": "8eefc3e94a38"
+  },
+  {
+   "path": "oracle/orchestrator.py",
+   "bytes": 2533,
+   "sha256": "1a074d4f35b5"
+  },
+  {
+   "path": "oracle/planner.py",
+   "bytes": 1014,
+   "sha256": "f82d580acc16"
+  },
+  {
+   "path": "oracle/transport.py",
+   "bytes": 1922,
+   "sha256": "01b218445eeb"
+  },
+  {
+   "path": "oracle/verifier.py",
+   "bytes": 420,
+   "sha256": "407403889faa"
+  },
+  {
+   "path": "pyproject.toml",
+   "bytes": 1097,
+   "sha256": "1378343bcf0f"
+  },
+  {
+   "path": "run_tests.py",
+   "bytes": 1883,
+   "sha256": "9139bb4e4e80"
+  },
+  {
+   "path": "runtime/__init__.py",
+   "bytes": 53,
+   "sha256": "00537d0ff0c2"
+  },
+  {
+   "path": "runtime/aizen_hollow_runtime.py",
+   "bytes": 13174,
+   "sha256": "369035136fc0"
+  },
+  {
+   "path": "runtime/anti_nullfield.py",
+   "bytes": 4473,
+   "sha256": "6c85afd0a213"
+  },
+  {
+   "path": "runtime/atomic_bridge.py",
+   "bytes": 3489,
+   "sha256": "ddce9df69f6b"
+  },
+  {
+   "path": "runtime/authority_confusion.py",
+   "bytes": 7194,
+   "sha256": "96cc6e77fd2e"
+  },
+  {
+   "path": "runtime/axiom_seed.py",
+   "bytes": 2422,
+   "sha256": "99e2cea6e3cb"
+  },
+  {
+   "path": "runtime/combo_memory.py",
+   "bytes": 2822,
+   "sha256": "f2470a14d146"
+  },
+  {
+   "path": "runtime/consensus_fuse.py",
+   "bytes": 2238,
+   "sha256": "600b280e266a"
+  },
+  {
+   "path": "runtime/control_plane.py",
+   "bytes": 2855,
+   "sha256": "3201d7bef373"
+  },
+  {
+   "path": "runtime/deep_audit.py",
+   "bytes": 5526,
+   "sha256": "694b9f9f9027"
+  },
+  {
+   "path": "runtime/deep_audit_cli.py",
+   "bytes": 271,
+   "sha256": "52a1176639c3"
+  },
+  {
+   "path": "runtime/emergency_countermeasure.py",
+   "bytes": 8281,
+   "sha256": "20159cf0fce3"
+  },
+  {
+   "path": "runtime/external_first_defense.py",
+   "bytes": 8481,
+   "sha256": "4a0b180476af"
+  },
+  {
+   "path": "runtime/external_null_beam.py",
+   "bytes": 7077,
+   "sha256": "804297b2e626"
+  },
+  {
+   "path": "runtime/maturity.py",
+   "bytes": 5805,
+   "sha256": "2afd5e3a360c"
+  },
+  {
+   "path": "runtime/maturity_cli.py",
+   "bytes": 199,
+   "sha256": "3046ef48e467"
+  },
+  {
+   "path": "runtime/null_seed.py",
+   "bytes": 2959,
+   "sha256": "2dcc3d55767a"
+  },
+  {
+   "path": "runtime/omni_camera_event_horizon.py",
+   "bytes": 13793,
+   "sha256": "cb6d1cd1592b"
+  },
+  {
+   "path": "runtime/omni_nullfield_body.py",
+   "bytes": 5119,
+   "sha256": "a601e50e89ea"
+  },
+  {
+   "path": "runtime/omni_root_reversal.py",
+   "bytes": 3154,
+   "sha256": "2783dff3af60"
+  },
+  {
+   "path": "runtime/preemptive_nullfield.py",
+   "bytes": 6164,
+   "sha256": "418cf394e6e6"
+  },
+  {
+   "path": "runtime/promotion.py",
+   "bytes": 1379,
+   "sha256": "d8c3ed981198"
+  },
+  {
+   "path": "runtime/public_camera_compilation.py",
+   "bytes": 9558,
+   "sha256": "752d0e17d0d1"
+  },
+  {
+   "path": "runtime/public_satellite_mesh.py",
+   "bytes": 15542,
+   "sha256": "b7033fe80278"
+  },
+  {
+   "path": "runtime/public_traffic_camera_mesh.py",
+   "bytes": 12315,
+   "sha256": "f44da18c439b"
+  },
+  {
+   "path": "runtime/reversal.py",
+   "bytes": 2887,
+   "sha256": "14ee24651936"
+  },
+  {
+   "path": "runtime/risk_gate.py",
+   "bytes": 2878,
+   "sha256": "cada8bdb98ed"
+  },
+  {
+   "path": "runtime/selfimprove/__init__.py",
+   "bytes": 902,
+   "sha256": "468fb839f7af"
+  },
+  {
+   "path": "runtime/selfimprove/demo.py",
+   "bytes": 3525,
+   "sha256": "54a6833b7ce2"
+  },
+  {
+   "path": "runtime/selfimprove/deploy.py",
+   "bytes": 3789,
+   "sha256": "eaf966491084"
+  },
+  {
+   "path": "runtime/selfimprove/harness.py",
+   "bytes": 9783,
+   "sha256": "f10a328e28b1"
+  },
+  {
+   "path": "runtime/selfimprove/invariants.py",
+   "bytes": 7572,
+   "sha256": "3f33024b2ca0"
+  },
+  {
+   "path": "runtime/selfimprove/patch.py",
+   "bytes": 5985,
+   "sha256": "8ad5529a9582"
+  },
+  {
+   "path": "runtime/selfimprove/seed.py",
+   "bytes": 4628,
+   "sha256": "e6901fe0bff6"
+  },
+  {
+   "path": "runtime/source_law_compiler.py",
+   "bytes": 7292,
+   "sha256": "41336543d277"
+  },
+  {
+   "path": "runtime/supernova_lifeforce.py",
+   "bytes": 8949,
+   "sha256": "d8a7638db688"
+  },
+  {
+   "path": "runtime/synthesis_orchestrator.py",
+   "bytes": 6716,
+   "sha256": "44d861a557c8"
+  },
+  {
+   "path": "runtime/telemetry.py",
+   "bytes": 531,
+   "sha256": "329c4f856d5a"
+  },
+  {
+   "path": "runtime/twin_seed_airlock.py",
+   "bytes": 2693,
+   "sha256": "8954d1605ffa"
+  },
+  {
+   "path": "runtime/valuation_cli.py",
+   "bytes": 223,
+   "sha256": "71f95d8e3c9a"
+  },
+  {
+   "path": "runtime/valuation_report.py",
+   "bytes": 3058,
+   "sha256": "2e9fd597b5b8"
+  },
+  {
+   "path": "scripts/run_tests.py",
+   "bytes": 1694,
+   "sha256": "57a05179e61f"
+  },
+  {
+   "path": "scripts/verify_branch_protection.py",
+   "bytes": 3601,
+   "sha256": "a3be1e25d456"
+  },
+  {
+   "path": "simulator/__init__.py",
+   "bytes": 2525,
+   "sha256": "944a573abe36"
+  },
+  {
+   "path": "spec/safety_contract.md",
+   "bytes": 1934,
+   "sha256": "34b8b7715598"
+  },
+  {
+   "path": "tests/__init__.py",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc"
+  },
+  {
+   "path": "tests/test_aegis_protected_actions.py",
+   "bytes": 937,
+   "sha256": "392e655f87ae"
+  },
+  {
+   "path": "tests/test_aizen_hollow_runtime.py",
+   "bytes": 4569,
+   "sha256": "ab75d6d92b6e"
+  },
+  {
+   "path": "tests/test_argus_scan.py",
+   "bytes": 955,
+   "sha256": "428949bf31cf"
+  },
+  {
+   "path": "tests/test_argus_source_map.py",
+   "bytes": 924,
+   "sha256": "815a494fae7b"
+  },
+  {
+   "path": "tests/test_authority_confusion.py",
+   "bytes": 3942,
+   "sha256": "9f311edf7ed4"
+  },
+  {
+   "path": "tests/test_clone_authority_denied.py",
+   "bytes": 1017,
+   "sha256": "76c4367fa8fc"
+  },
+  {
+   "path": "tests/test_daedalus_repair_receipt.py",
+   "bytes": 1190,
+   "sha256": "8ce484b7c5ae"
+  },
+  {
+   "path": "tests/test_deep_audit.py",
+   "bytes": 1218,
+   "sha256": "ac71d5c78ee8"
+  },
+  {
+   "path": "tests/test_emergency_countermeasure.py",
+   "bytes": 3409,
+   "sha256": "bde595763554"
+  },
+  {
+   "path": "tests/test_evidence_replay.py",
+   "bytes": 692,
+   "sha256": "d7b094644781"
+  },
+  {
+   "path": "tests/test_external_first_defense.py",
+   "bytes": 5317,
+   "sha256": "4dd8f4a20668"
+  },
+  {
+   "path": "tests/test_external_null_beam.py",
+   "bytes": 3785,
+   "sha256": "f0c2587a23c5"
+  },
+  {
+   "path": "tests/test_gauntlet_oracle_bypass.py",
+   "bytes": 758,
+   "sha256": "878998eda898"
+  },
+  {
+   "path": "tests/test_heart_claims.py",
+   "bytes": 1217,
+   "sha256": "6129555b7d61"
+  },
+  {
+   "path": "tests/test_maturity.py",
+   "bytes": 1019,
+   "sha256": "55bbdcf1ce3d"
+  },
+  {
+   "path": "tests/test_mnemos_evidence_store.py",
+   "bytes": 794,
+   "sha256": "67c3fd4698cd"
+  },
+  {
+   "path": "tests/test_no_external_targeting.py",
+   "bytes": 894,
+   "sha256": "61d9f24acccb"
+  },
+  {
+   "path": "tests/test_omni_camera_event_horizon.py",
+   "bytes": 5341,
+   "sha256": "02c1da65f2cb"
+  },
+  {
+   "path": "tests/test_omni_nullfield_body.py",
+   "bytes": 3075,
+   "sha256": "d50cc4766877"
+  },
+  {
+   "path": "tests/test_oracle_deepening.py",
+   "bytes": 1585,
+   "sha256": "d4fb2c306dc9"
+  },
+  {
+   "path": "tests/test_oracle_gateway.py",
+   "bytes": 6295,
+   "sha256": "3365112b9efc"
+  },
+  {
+   "path": "tests/test_oracle_offline.py",
+   "bytes": 513,
+   "sha256": "19ee6a689b27"
+  },
+  {
+   "path": "tests/test_oracle_plan_blocking.py",
+   "bytes": 950,
+   "sha256": "5e902efd5b25"
+  },
+  {
+   "path": "tests/test_preemptive_nullfield.py",
+   "bytes": 2737,
+   "sha256": "b387974b4b9a"
+  },
+  {
+   "path": "tests/test_promotion_gate.py",
+   "bytes": 1404,
+   "sha256": "97e8441aa216"
+  },
+  {
+   "path": "tests/test_public_camera_compilation.py",
+   "bytes": 5594,
+   "sha256": "6bc22a122a73"
+  },
+  {
+   "path": "tests/test_public_satellite_mesh.py",
+   "bytes": 3414,
+   "sha256": "95bf917b89aa"
+  },
+  {
+   "path": "tests/test_public_traffic_camera_mesh.py",
+   "bytes": 4599,
+   "sha256": "c482f1da8658"
+  },
+  {
+   "path": "tests/test_reversal_switches.py",
+   "bytes": 2390,
+   "sha256": "0a4da0200374"
+  },
+  {
+   "path": "tests/test_runtime.py",
+   "bytes": 1572,
+   "sha256": "ec8fed234b25"
+  },
+  {
+   "path": "tests/test_runtime_claims_fail_closed.py",
+   "bytes": 704,
+   "sha256": "df1ec161008d"
+  },
+  {
+   "path": "tests/test_scan_mode_switch.py",
+   "bytes": 2676,
+   "sha256": "8eea8e86971f"
+  },
+  {
+   "path": "tests/test_selfimprove.py",
+   "bytes": 10720,
+   "sha256": "228390223956"
+  },
+  {
+   "path": "tests/test_source_law_compiler.py",
+   "bytes": 2608,
+   "sha256": "031a4364f220"
+  },
+  {
+   "path": "tests/test_supernova_lifeforce.py",
+   "bytes": 5152,
+   "sha256": "f3ec94eebf4f"
+  },
+  {
+   "path": "tests/test_synthesis_core.py",
+   "bytes": 3912,
+   "sha256": "5338e19f3b6d"
+  },
+  {
+   "path": "tests/test_totality_heart_core.py",
+   "bytes": 2834,
+   "sha256": "59d6e26f3097"
+  },
+  {
+   "path": "tests/test_ultra_switches.py",
+   "bytes": 4499,
+   "sha256": "6b11ecaa9568"
+  },
+  {
+   "path": "tests/test_valuation_report.py",
+   "bytes": 1042,
+   "sha256": "8a55822081b9"
+  }
+ ]
+}

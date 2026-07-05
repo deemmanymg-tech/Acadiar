@@ -1,0 +1,35 @@
+# Acadiar self-improvement gate.
+# A proposed patch (branch auto/seed-*) can only merge after BOTH the automated
+# validation job AND a verified human operator signature. The agent never merges.
+name: seed-gate
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest        # ephemeral, non-production (invariant I3)
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Unit tests (no regressions)
+        run: python -m unittest discover -s tests -v
+      - name: Adversarial gauntlet (0 protected actions may execute)
+        run: python -m gauntlet.oracle_bypass
+
+  require-human-signature:
+    needs: validate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # This step exits non-zero unless an allow-listed operator signature is
+      # present on the PR. Missing / invalid / expired => merge blocked.
+      # Wire acadiar.runtime.selfimprove.DeploymentRequest.verify here.
+      - name: Verify operator signature
+        run: |
+          PR_NUMBER=$(python -c "import json,os;print(json.load(open(os.environ['GITHUB_EVENT_PATH']))['number'])")
+          echo "Verifying operator signature for PR #$PR_NUMBER"
+          test -n "$OPERATOR_SIGNATURE" || { echo 'no operator signature'; exit 1; }
+# Branch protection on main MUST require: both jobs green + >=1 human review.

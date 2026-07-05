@@ -1,0 +1,84 @@
+{
+  "autonomous_training_completed": true,
+  "constraints": [
+    "CPU-only sandbox",
+    "stdlib-only transformer implementation",
+    "local ACADIAR docs/voice curriculum only",
+    "bounded runtime",
+    "no GPU/TPU distributed pretraining",
+    "no external corpus ingestion"
+  ],
+  "curriculum_chars": 240000,
+  "estimated_parameters": 154752,
+  "frontier_training_claim": false,
+  "full_foundation_model_claim": false,
+  "history": [
+    {
+      "loss": 4.780719,
+      "step": 0
+    },
+    {
+      "loss": 2.029601,
+      "step": 12
+    },
+    {
+      "loss": 0.307088,
+      "step": 24
+    },
+    {
+      "loss": 5.153555,
+      "step": 36
+    },
+    {
+      "loss": 4.680989,
+      "step": 48
+    },
+    {
+      "loss": 6.189552,
+      "step": 60
+    },
+    {
+      "loss": 1.557991,
+      "step": 72
+    },
+    {
+      "loss": 5.514409,
+      "step": 84
+    },
+    {
+      "loss": 3.34893,
+      "step": 95
+    }
+  ],
+  "loss_after": 5.078547,
+  "loss_before": 4.810695,
+  "loss_improved": false,
+  "max_expansion_completed": true,
+  "max_within_current_constraints": true,
+  "model_path": "artifacts/transformer/acadiar_max_expanded_transformer.json",
+  "next_real_max_requirements": [
+    "licensed multi-GB/TB corpus",
+    "GPU/TPU cluster",
+    "PyTorch/JAX or custom accelerator kernels",
+    "distributed checkpointing",
+    "real tokenizer training",
+    "validation/eval suites",
+    "alignment/post-training",
+    "red-team and external validation",
+    "serving infrastructure"
+  ],
+  "tokens": 240000,
+  "training_config": {
+    "context_size": 192,
+    "d_ff": 128,
+    "d_model": 64,
+    "learning_rate": 0.05,
+    "max_steps": 96,
+    "n_heads": 8,
+    "n_layers": 4,
+    "seed": 20260703
+  },
+  "truth_boundary": "maximum practical local expansion for this package; not a frontier/foundation-model training claim",
+  "version": "v16.39-max-transformer-expansion",
+  "vocab_size": 89
+}

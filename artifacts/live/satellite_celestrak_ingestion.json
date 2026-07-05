@@ -1,0 +1,23 @@
+{
+  "boundary": "public orbital element ingestion only; no satellite command/control",
+  "generated_at": "2026-07-04T18:05:41.057477+00:00",
+  "live_fetch": {
+    "byte_count": 18,
+    "content_type": "application/json",
+    "error": null,
+    "fetched_at": "2026-07-04T18:05:41.057277+00:00",
+    "ok": true,
+    "sha256": "f16fc9dfd16f1dce3cb321fe2c1fa5ce75b64a7204e7c783b3951ae158b6dc64",
+    "status_code": 200,
+    "url": "file:///tmp/tmphb9t7s_n/sat.json"
+  },
+  "provider": "CELESTRAK",
+  "record_count": 1,
+  "sample": [
+    {
+      "name": "SAT-A"
+    }
+  ],
+  "tool": "PublicSatelliteLiveIngestor.ingest_celestrak_active",
+  "url": "file:///tmp/tmphb9t7s_n/sat.json"
+}

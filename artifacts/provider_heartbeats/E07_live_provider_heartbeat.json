@@ -1,0 +1,13 @@
+{
+  "endpoint_present": false,
+  "generated_at": "2026-07-04T18:05:41.058795+00:00",
+  "key_fingerprint": null,
+  "key_fingerprint_present": false,
+  "latency_ms": null,
+  "live_call_verified": false,
+  "raw_secret_stored": false,
+  "request_id": null,
+  "status": "E07_KEY_OR_ENDPOINT_MISSING",
+  "status_code": null,
+  "version": "v16.72-live-provider-heartbeat"
+}

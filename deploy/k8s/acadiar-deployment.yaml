@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: acadiar-core
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: acadiar
+  template:
+    metadata:
+      labels:
+        app: acadiar
+    spec:
+      containers:
+        - name: acadiar
+          image: acadiar-os:latest
+          ports:
+            - containerPort: 8000
+          resources:
+            limits:
+              cpu: "4"
+              memory: "8Gi"

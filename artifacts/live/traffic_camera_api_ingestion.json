@@ -1,0 +1,18 @@
+{
+  "boundary": "public read-only camera/traffic metadata ingestion; no private access or identity processing",
+  "generated_at": "2026-07-04T18:05:41.058226+00:00",
+  "live_fetch": {
+    "byte_count": 25,
+    "content_type": "application/json",
+    "error": null,
+    "fetched_at": "2026-07-04T18:05:41.058047+00:00",
+    "ok": true,
+    "sha256": "c84e66924563d4c175c322f21716637c6fa17c07f69c909daf07458134bc3dd7",
+    "status_code": 200,
+    "url": "file:///tmp/tmphb9t7s_n/cams.json"
+  },
+  "record_count": 1,
+  "schema_type": "dict",
+  "tool": "TrafficCameraLiveIngestor.ingest_json_api",
+  "url": "file:///tmp/tmphb9t7s_n/cams.json"
+}

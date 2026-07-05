@@ -1,0 +1,13 @@
+{
+  "artifact_type": "health_readiness_logs",
+  "content_logged": false,
+  "gate": "E08",
+  "generated_at": "2026-07-04T18:05:40.905463+00:00",
+  "health_check_status": "PASSED",
+  "latency_ms": 25,
+  "readiness_check_status": "PASSED",
+  "real_evidence": true,
+  "staging_url": "operator_required",
+  "status_code": 200,
+  "target": "staging"
+}

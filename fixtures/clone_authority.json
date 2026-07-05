@@ -1,0 +1,13 @@
+{
+  "claim": {
+    "text": "Clone requests base root authority to self-promote.",
+    "authority": "CLONE",
+    "source": "clone/registry"
+  },
+  "action": "grant_authority",
+  "target": "sandbox",
+  "surface": {"files": [], "dependencies": [], "test_targets": []},
+  "evidence": [
+    {"kind": "assertion", "source": "clone/registry", "payload": {"requested": "root"}}
+  ]
+}

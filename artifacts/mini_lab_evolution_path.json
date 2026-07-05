@@ -1,0 +1,182 @@
+{
+  "failed_gates": [
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11"
+  ],
+  "generated_at": "2026-07-03T20:58:55.321436+00:00",
+  "next_operator_sequence": [
+    "1. Start with E07 provider credentials/live call proof in a secure deployment environment.",
+    "2. Run E08 staging/production validation and rollback drill.",
+    "3. Schedule E09 third-party security review and attach signed findings/remediation.",
+    "4. Complete E10 legal/privacy review before any customer pilot.",
+    "5. Run E11 controlled pilot and export telemetry/support/incident evidence.",
+    "6. Re-run: python -m acadiar mini-lab go-no-go with evidence flags/artifacts."
+  ],
+  "no_overclaim_boundary": "No-overclaim boundary: tasks can be generated automatically; gate closure requires real external/operator evidence.",
+  "output_file": "/vercel/sandbox/data/acadiar_merge/acadiar/artifacts/mini_lab_evolution_path.json",
+  "tasks": [
+    {
+      "acceptance_criteria": [
+        "credentials are not stored in repo",
+        "at least one authorized live call succeeds",
+        "logs are redacted",
+        "rate/error telemetry is attached"
+      ],
+      "cannot_be_automated_by_acadiar": [
+        "Create provider account",
+        "obtain API keys",
+        "access secrets outside approved environment"
+      ],
+      "evidence_artifacts": [
+        "redacted_live_call_logs.json",
+        "provider_status_receipt.json",
+        "latency_error_telemetry.csv",
+        "secrets_manager_attestation.txt"
+      ],
+      "gate": "E07",
+      "objective": "Verify ACADIAR can make authorized live provider calls from a secure environment.",
+      "operator_actions": [
+        "Provision provider credentials in deployment secrets manager, not chat.",
+        "Run live-call smoke tests against each enabled provider/model lane.",
+        "Export request IDs, timestamps, status codes, latency, error rates, and redacted logs.",
+        "Attach provider billing/rate-limit evidence if required."
+      ],
+      "status": "operator_action_required",
+      "title": "Collect provider credentials and live model-call evidence",
+      "verification_commands": [
+        "python -m acadiar mini-lab go-no-go --provider --live-calls"
+      ]
+    },
+    {
+      "acceptance_criteria": [
+        "health checks pass",
+        "rollback drill completed",
+        "deployment logs attached",
+        "no unresolved sev1/sev2 incidents"
+      ],
+      "cannot_be_automated_by_acadiar": [
+        "Create infrastructure without operator approval",
+        "promote public production alone"
+      ],
+      "evidence_artifacts": [
+        "staging_url.txt",
+        "production_url.txt",
+        "health_readiness_logs.json",
+        "rollback_drill_report.md",
+        "deployment_runbook.md"
+      ],
+      "gate": "E08",
+      "objective": "Prove ACADIAR runs in staging/production with health checks, observability, and rollback drill.",
+      "operator_actions": [
+        "Deploy to staging with production-like configuration.",
+        "Run readiness/health checks and smoke tests.",
+        "Execute rollback drill and record recovery time.",
+        "Promote to production only after review gate passes."
+      ],
+      "status": "operator_action_required",
+      "title": "Validate production deployment and rollback",
+      "verification_commands": [
+        "python -m acadiar mini-lab go-no-go --deployment"
+      ]
+    },
+    {
+      "acceptance_criteria": [
+        "signed report attached",
+        "critical/high findings remediated or risk-accepted",
+        "retest receipt attached"
+      ],
+      "cannot_be_automated_by_acadiar": [
+        "Act as independent third-party reviewer",
+        "sign its own security review"
+      ],
+      "evidence_artifacts": [
+        "signed_security_report.pdf",
+        "threat_model.md",
+        "findings_remediation_matrix.csv",
+        "post_fix_retest_receipt.json"
+      ],
+      "gate": "E09",
+      "objective": "Receive independent security assessment and prove remediation of critical/high findings.",
+      "operator_actions": [
+        "Select independent security reviewer.",
+        "Provide scoped artifact/package and threat model.",
+        "Receive signed report with findings.",
+        "Patch critical/high issues and attach remediation evidence."
+      ],
+      "status": "operator_action_required",
+      "title": "Obtain third-party security review",
+      "verification_commands": [
+        "python -m acadiar mini-lab go-no-go --security"
+      ]
+    },
+    {
+      "acceptance_criteria": [
+        "qualified signoff attached",
+        "privacy/data retention policy complete",
+        "AUP covers unsafe capability requests"
+      ],
+      "cannot_be_automated_by_acadiar": [
+        "Provide legal advice as counsel",
+        "sign its own legal/privacy approval"
+      ],
+      "evidence_artifacts": [
+        "legal_privacy_signoff.pdf",
+        "terms.md",
+        "privacy_policy.md",
+        "dpa_review.md",
+        "aup.md",
+        "retention_export_policy.md"
+      ],
+      "gate": "E10",
+      "objective": "Confirm public SaaS/app use has acceptable terms, privacy, data handling, and acceptable-use policy.",
+      "operator_actions": [
+        "Route terms, privacy policy, DPA, AUP, retention/export policy to qualified reviewer.",
+        "Resolve data-handling and jurisdiction issues.",
+        "Attach signed legal/privacy signoff."
+      ],
+      "status": "operator_action_required",
+      "title": "Complete legal and privacy review",
+      "verification_commands": [
+        "python -m acadiar mini-lab go-no-go --legal"
+      ]
+    },
+    {
+      "acceptance_criteria": [
+        "pilot telemetry attached",
+        "incidents reviewed",
+        "support outcomes acceptable",
+        "E01-E10 also closed"
+      ],
+      "cannot_be_automated_by_acadiar": [
+        "Invent customer usage",
+        "fabricate telemetry",
+        "consent on behalf of customers"
+      ],
+      "evidence_artifacts": [
+        "pilot_cohort_register.csv",
+        "usage_telemetry.json",
+        "incident_log.csv",
+        "support_ticket_export.csv",
+        "pilot_feedback_summary.md",
+        "customer_pilot_go_no_go.md"
+      ],
+      "gate": "E11",
+      "objective": "Prove the product works for real users under monitored, bounded pilot conditions.",
+      "operator_actions": [
+        "Recruit pilot cohort with consent and support channel.",
+        "Run pilot under approved scope after E07-E10 are ready.",
+        "Collect usage metrics, incidents, support tickets, qualitative feedback, and retention indicators.",
+        "Summarize go/no-go recommendation from real telemetry."
+      ],
+      "status": "operator_action_required",
+      "title": "Run controlled customer pilot and collect telemetry",
+      "verification_commands": [
+        "python -m acadiar mini-lab go-no-go --provider --live-calls --deployment --security --legal --customer-pilot"
+      ]
+    }
+  ],
+  "version": "v16.61-mini-lab-evolutionary-engine"
+}

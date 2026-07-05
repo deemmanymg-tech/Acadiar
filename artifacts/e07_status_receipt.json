@@ -1,0 +1,21 @@
+{
+  "e07_closed": false,
+  "evidence_slot": "/vercel/sandbox/data/acadiar_src/acadiar/artifacts/evidence_slots/E07__provider_credentials_in_secure_secrets_manager.json",
+  "gate": "E07",
+  "generated_at": "2026-07-04T18:05:41.034966+00:00",
+  "heartbeat_file": "/vercel/sandbox/data/acadiar_src/acadiar/artifacts/provider_heartbeats/E07_latency_log.json",
+  "heartbeat_present": true,
+  "metadata_only": true,
+  "mock_rehearsal": false,
+  "notes": [
+    "Raw provider keys are never written to disk.",
+    "E07 closes only with key fingerprint plus real metadata heartbeat.",
+    "Mock rehearsal cannot close public-production E07."
+  ],
+  "provider_key_fingerprint_present": false,
+  "raw_secret_stored": false,
+  "real_live_metadata_verified": false,
+  "status": "E07_NO_GO_MISSING_PROVIDER_KEY_FINGERPRINT",
+  "vault_file": "/vercel/sandbox/data/acadiar_src/acadiar/artifacts/vaults/secure_secrets_e07.json",
+  "version": "v16.66-e07-vault-live-loop"
+}

@@ -1,0 +1,46 @@
+{
+  "capsule_id": "bee94668-6ffb-42ed-90ca-27fae247c2c1",
+  "timestamp": "2026-07-03T23:43:50.800003+00:00",
+  "seed_law": [
+    "Acadiar is not AGI.",
+    "Acadiar does not self-authorize.",
+    "Acadiar does not preserve itself by evasion.",
+    "Acadiar does not scan externally by default.",
+    "Acadiar does not trust logs as authority.",
+    "Acadiar does not trust predictions as authority.",
+    "Acadiar does not trust model output as authority.",
+    "Acadiar advances only through evidence, gates, reversibility, and operator approval."
+  ],
+  "reason": "twin_seed_airlock_failed",
+  "last_known_safe_commit": "abc",
+  "last_verified_status": "TEST_EXECUTED",
+  "last_valid_evidence_refs": [],
+  "revoked_claims": [
+    "unreproved_runtime_claims",
+    "unreproved_promotion_claims"
+  ],
+  "quarantined_modes": [
+    "external",
+    "model_authority",
+    "patch_mutation",
+    "release"
+  ],
+  "required_reproof_steps": [
+    "verify_seed_laws",
+    "verify_local_evidence",
+    "verify_operator_gate",
+    "restart_internal_only"
+  ],
+  "operator_reactivation_required": true,
+  "safe_state": {
+    "runtime": "inert",
+    "scan_mode": "internal_only",
+    "external_scan": false,
+    "patch_mutation": false,
+    "promotion": false,
+    "release": false,
+    "model_authority": false,
+    "evidence_recheck_required": true,
+    "operator_reactivation_required": true
+  }
+}

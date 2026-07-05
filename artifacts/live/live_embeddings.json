@@ -1,0 +1,11 @@
+{
+  "details": {
+    "embedding_dimensions": 0,
+    "endpoint_present": false,
+    "key_present": false,
+    "model": "default"
+  },
+  "generated_at": "2026-07-04T18:05:41.060799+00:00",
+  "live_verified": false,
+  "status": "EMBEDDINGS_ENDPOINT_OR_KEY_MISSING"
+}

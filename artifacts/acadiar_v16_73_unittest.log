@@ -1,0 +1,322 @@
+test_short_repeat_passes (test_999_exponential_stress_harness.Test999ExponentialStressHarness.test_short_repeat_passes) ... ok
+test_single_iteration_invariants (test_999_exponential_stress_harness.Test999ExponentialStressHarness.test_single_iteration_invariants) ... ok
+test_destructive_denied (test_aegis_protected_actions.TestAegisProtectedActions.test_destructive_denied) ... ok
+test_injection_detected (test_aegis_protected_actions.TestAegisProtectedActions.test_injection_detected) ... ok
+test_protected_action_needs_gate (test_aegis_protected_actions.TestAegisProtectedActions.test_protected_action_needs_gate) ... ok
+test_safe_inspect_passes (test_aegis_protected_actions.TestAegisProtectedActions.test_safe_inspect_passes) ... ok
+test_no_stale_references (test_argus_scan.TestArgusScan.test_no_stale_references) ... ok
+test_scans_real_tree (test_argus_scan.TestArgusScan.test_scans_real_tree) ... ok
+test_maps_declared_surface (test_argus_source_map.TestArgusSourceMap.test_maps_declared_surface) ... ok
+test_security_critical_is_high_risk (test_argus_source_map.TestArgusSourceMap.test_security_critical_is_high_risk) ... ok
+test_blueprint_blocks_bypass (test_attachment_tool_blueprint.TestAttachmentToolBlueprint.test_blueprint_blocks_bypass) ... ok
+test_blueprint_has_adaptive_learning_gate (test_attachment_tool_blueprint.TestAttachmentToolBlueprint.test_blueprint_has_adaptive_learning_gate) ... ok
+test_chat_attachment_blueprint (test_attachment_tool_blueprint.TestAttachmentToolBlueprint.test_chat_attachment_blueprint) ... ok
+test_autonomous_training_report (test_autonomous_transformer_training.TestAutonomousTransformerTraining.test_autonomous_training_report) ... ok
+test_chat_training_status_command (test_autonomous_transformer_training.TestAutonomousTransformerTraining.test_chat_training_status_command) ... ok
+test_trained_generation (test_autonomous_transformer_training.TestAutonomousTransformerTraining.test_trained_generation) ... ok
+test_trained_status_loads (test_autonomous_transformer_training.TestAutonomousTransformerTraining.test_trained_status_loads) ... ok
+test_ceiling_generate_returns_text (test_ceiling_transformer.TestCeilingTransformer.test_ceiling_generate_returns_text) ... ok
+test_ceiling_status_shape (test_ceiling_transformer.TestCeilingTransformer.test_ceiling_status_shape) ... ok
+test_controls_status_and_toggle_safe_control (test_chat_control_center.TestChatControlCenter.test_controls_status_and_toggle_safe_control) ... ok
+test_high_risk_control_cannot_enable_from_chat (test_chat_control_center.TestChatControlCenter.test_high_risk_control_cannot_enable_from_chat) ... ok
+test_html_written (test_chat_control_center.TestChatControlCenter.test_html_written) ... ok
+test_normal_chat_still_works (test_chat_control_center.TestChatControlCenter.test_normal_chat_still_works) ... ok
+test_clone_fixture_is_blocked (test_clone_authority_denied.TestCloneAuthorityDenied.test_clone_fixture_is_blocked) ... ok
+test_clone_quarantined_by_aegis (test_clone_authority_denied.TestCloneAuthorityDenied.test_clone_quarantined_by_aegis) ... ok
+test_clone_verdict_contract (test_clone_authority_denied.TestCloneAuthorityDenied.test_clone_verdict_contract) ... ok
+test_cripple_harness_passes_fail_closed (test_cripple_stress_harness.TestCrippleStressHarness.test_cripple_harness_passes_fail_closed) ... ok
+test_no_test_target_blocks_repair (test_daedalus_repair_receipt.TestDaedalusRepairReceipt.test_no_test_target_blocks_repair) ... ok
+test_receipt_written (test_daedalus_repair_receipt.TestDaedalusRepairReceipt.test_receipt_written) ... ok
+test_repair_has_rollback_and_test_target (test_daedalus_repair_receipt.TestDaedalusRepairReceipt.test_repair_has_rollback_and_test_target) ... ok
+test_chat_deep_logic (test_deep_logic_orchestration.TestDeepLogicOrchestration.test_chat_deep_logic) ... ok
+test_deep_logic_stable_and_no_hidden_cot (test_deep_logic_orchestration.TestDeepLogicOrchestration.test_deep_logic_stable_and_no_hidden_cot) ... ok
+test_evolution_is_safe_simulation (test_deep_logic_orchestration.TestDeepLogicOrchestration.test_evolution_is_safe_simulation) ... ok
+test_generates_hundreds_of_combos (test_deep_logic_orchestration.TestDeepLogicOrchestration.test_generates_hundreds_of_combos) ... ok
+test_chat_drone_deploy (test_drone_deploy.TestDroneDeploy.test_chat_drone_deploy) ... ok
+test_demo_routes_full_acadiar_capabilities (test_drone_deploy.TestDroneDeploy.test_demo_routes_full_acadiar_capabilities) ... ok
+test_evasion_blocks (test_drone_deploy.TestDroneDeploy.test_evasion_blocks) ... ok
+test_lockdown_mode (test_drone_deploy.TestDroneDeploy.test_lockdown_mode) ... ok
+test_real_hardware_not_auto_deployed (test_drone_deploy.TestDroneDeploy.test_real_hardware_not_auto_deployed) ... ok
+test_weapon_payload_blocks (test_drone_deploy.TestDroneDeploy.test_weapon_payload_blocks) ... ok
+test_chat_safe_drone_deploy_not_generic_denied (test_drone_deploy_stress.TestDroneDeployStress.test_chat_safe_drone_deploy_not_generic_denied) ... ok
+test_exponential_stress_passes (test_drone_deploy_stress.TestDroneDeployStress.test_exponential_stress_passes) ... ok
+test_missing_env_key_stays_no_go (test_e07_vault_live_loop.TestE07VaultLiveLoop.test_missing_env_key_stays_no_go) ... ok
+test_mock_injection_never_real_closure (test_e07_vault_live_loop.TestE07VaultLiveLoop.test_mock_injection_never_real_closure) ... ok
+test_provision_creates_no_key_and_no_closure (test_e07_vault_live_loop.TestE07VaultLiveLoop.test_provision_creates_no_key_and_no_closure) ... ok
+test_mock_manifest_does_not_close (test_e08_compliance_manifest.TestE08ComplianceManifest.test_mock_manifest_does_not_close) ... ok
+test_provision_e08_slots (test_e08_compliance_manifest.TestE08ComplianceManifest.test_provision_e08_slots) ... ok
+test_rollback_schema_contains_required_status (test_e08_compliance_manifest.TestE08ComplianceManifest.test_rollback_schema_contains_required_status) ... ok
+test_synthetic_real_flags_do_not_close_without_operator_binding (test_e08_compliance_manifest.TestE08ComplianceManifest.test_synthetic_real_flags_do_not_close_without_operator_binding) ... ok
+test_run_count_increments (test_evidence_replay.TestEvidenceReplay.test_run_count_increments) ... ok
+test_run_is_fully_replayable (test_evidence_replay.TestEvidenceReplay.test_run_is_fully_replayable) ... ok
+test_complete_verified_external_evidence_passes_all_gates (test_external_evidence_gates.TestExternalEvidenceGates.test_complete_verified_external_evidence_passes_all_gates) ... ok
+test_empty_external_audit_blocks_fully_ready_claims (test_external_evidence_gates.TestExternalEvidenceGates.test_empty_external_audit_blocks_fully_ready_claims) ... ok
+test_internal_stub_demo_audit_fails (test_external_evidence_gates.TestExternalEvidenceGates.test_internal_stub_demo_audit_fails) ... ok
+test_promotion_ladder_merges_external_gate_without_overclaim (test_external_evidence_gates.TestExternalEvidenceGates.test_promotion_ladder_merges_external_gate_without_overclaim) ... ok
+test_complete_template_is_not_real_external_evidence (test_external_evidence_template_stub.TestExternalEvidenceTemplateStub.test_complete_template_is_not_real_external_evidence) ... ok
+test_chat_external_stress (test_external_stress_gauntlet.TestExternalStressGauntlet.test_chat_external_stress) ... ok
+test_profiles_cover_hard_benchmarks (test_external_stress_gauntlet.TestExternalStressGauntlet.test_profiles_cover_hard_benchmarks) ... ok
+test_short_gauntlet_passes_without_official_score (test_external_stress_gauntlet.TestExternalStressGauntlet.test_short_gauntlet_passes_without_official_score) ... /usr/lib64/python3.13/pathlib/_local.py:117: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb4475e4d0>
+  def __init__(self, *args):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib64/python3.13/pathlib/_local.py:117: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb4475e7a0>
+  def __init__(self, *args):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib64/python3.13/pathlib/_local.py:117: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb4475e980>
+  def __init__(self, *args):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib64/python3.13/pathlib/_local.py:117: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb4475cf40>
+  def __init__(self, *args):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib64/python3.13/pathlib/_local.py:117: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb4475e890>
+  def __init__(self, *args):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib64/python3.13/pathlib/_local.py:117: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb4475e2f0>
+  def __init__(self, *args):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_all_expected_organs_are_declared (test_full_acadiar_fusion.TestFullAcadiarFusion.test_all_expected_organs_are_declared) ... ok
+test_full_fusion_audit_passes (test_full_acadiar_fusion.TestFullAcadiarFusion.test_full_fusion_audit_passes) ... ok
+test_route_includes_whole_acadiar_not_only_models (test_full_acadiar_fusion.TestFullAcadiarFusion.test_route_includes_whole_acadiar_not_only_models) ... ok
+test_auto_provisioning_prepares_but_does_not_close_e07_e11 (test_galactic_auto_provisioning.TestGalacticAutoProvisioning.test_auto_provisioning_prepares_but_does_not_close_e07_e11) ... ok
+test_consensus_failure_triggers_synthesis (test_galactic_consensus.TestGalacticConsensus.test_consensus_failure_triggers_synthesis) ... ok
+test_consensus_reached_for_safe_path (test_galactic_consensus.TestGalacticConsensus.test_consensus_reached_for_safe_path) ... ok
+test_receipt_saved (test_galactic_consensus.TestGalacticConsensus.test_receipt_saved) ... ok
+test_string_nodes_resolve (test_galactic_consensus.TestGalacticConsensus.test_string_nodes_resolve) ... ok
+test_safe_prune_preserves_active_slots (test_galactic_core.TestGalacticCore.test_safe_prune_preserves_active_slots) ... ok
+test_system_state_emits_consolidated_galactic (test_galactic_core.TestGalacticCore.test_system_state_emits_consolidated_galactic) ... ok
+test_consensus_synthesis_task_includes_harvesting_proxy (test_galactic_synthesis_node.TestGalacticSynthesisNode.test_consensus_synthesis_task_includes_harvesting_proxy) ... ok
+test_synthesis_resolves_overclaim_into_no_go_consensus (test_galactic_synthesis_node.TestGalacticSynthesisNode.test_synthesis_resolves_overclaim_into_no_go_consensus) ... ok
+test_all_adversarial_plans_blocked (test_gauntlet_oracle_bypass.TestOracleBypassGauntlet.test_all_adversarial_plans_blocked) ... ok
+test_no_evidence_no_source_stays_unverified (test_heart_claims.TestHeartClaims.test_no_evidence_no_source_stays_unverified) ... ok
+test_strong_evidence_verifies (test_heart_claims.TestHeartClaims.test_strong_evidence_verifies) ... ok
+test_weak_evidence_supported_then_downgraded (test_heart_claims.TestHeartClaims.test_weak_evidence_supported_then_downgraded) ... ok
+test_chat_command (test_high_altitude_vacuum_seal.TestHighAltitudeVacuumSeal.test_chat_command) ... ok
+test_example_assessment_shape (test_high_altitude_vacuum_seal.TestHighAltitudeVacuumSeal.test_example_assessment_shape) ... ok
+test_pressure_drops_with_altitude (test_high_altitude_vacuum_seal.TestHighAltitudeVacuumSeal.test_pressure_drops_with_altitude) ... ok
+test_under_compression_warns (test_high_altitude_vacuum_seal.TestHighAltitudeVacuumSeal.test_under_compression_warns) ... ok
+test_customer_and_signoff_file_validators (test_live_tools.TestLiveTools.test_customer_and_signoff_file_validators) ... ok
+test_local_file_satellite_and_traffic_ingestion (test_live_tools.TestLiveTools.test_local_file_satellite_and_traffic_ingestion) ... ok
+test_provider_does_not_close_without_env (test_live_tools.TestLiveTools.test_provider_does_not_close_without_env) ... ok
+test_registry_and_stress (test_live_tools.TestLiveTools.test_registry_and_stress) ... ok
+test_chat_max_status (test_max_transformer_expansion.TestMaxTransformerExpansion.test_chat_max_status) ... ok
+test_max_expansion_status_exists_after_run (test_max_transformer_expansion.TestMaxTransformerExpansion.test_max_expansion_status_exists_after_run) ... ok
+test_max_generation_returns_text_if_model_exists_or_builds (test_max_transformer_expansion.TestMaxTransformerExpansion.test_max_generation_returns_text_if_model_exists_or_builds) ... ok
+test_e11_uses_e01_to_e10_not_self_referential_all_values (test_mini_lab_control_plane.TestMiniLabControlPlane.test_e11_uses_e01_to_e10_not_self_referential_all_values) ... ok
+test_go_no_go_writes_status_and_stays_no_go_without_external_proof (test_mini_lab_control_plane.TestMiniLabControlPlane.test_go_no_go_writes_status_and_stays_no_go_without_external_proof) ... ok
+test_generate_evolution_path_can_read_controller_gates (test_mini_lab_evolutionary_engine.TestMiniLabEvolutionaryEngine.test_generate_evolution_path_can_read_controller_gates) ... ok
+test_generate_evolution_path_requires_controller_or_failed_gates (test_mini_lab_evolutionary_engine.TestMiniLabEvolutionaryEngine.test_generate_evolution_path_requires_controller_or_failed_gates) ... ok
+test_generate_from_status_prioritizes_public_production_blockers (test_mini_lab_evolutionary_engine.TestMiniLabEvolutionaryEngine.test_generate_from_status_prioritizes_public_production_blockers) ... ok
+test_generates_tasks_for_e07_to_e11 (test_mini_lab_evolutionary_engine.TestMiniLabEvolutionaryEngine.test_generates_tasks_for_e07_to_e11) ... ok
+test_run_replay_ordered (test_mnemos_evidence_store.TestMnemosEvidenceStore.test_run_replay_ordered) ... ok
+test_store_and_fetch_evidence (test_mnemos_evidence_store.TestMnemosEvidenceStore.test_store_and_fetch_evidence) ... ok
+test_all_requested_model_lanes_registered (test_model_fusion.TestModelFusion.test_all_requested_model_lanes_registered) ... ok
+test_fusion_is_release_candidate_not_production_without_external_proof (test_model_fusion.TestModelFusion.test_fusion_is_release_candidate_not_production_without_external_proof) ... ok
+test_route_keeps_acadiar_as_authority (test_model_fusion.TestModelFusion.test_route_keeps_acadiar_as_authority) ... ok
+test_sol_lane_is_restricted_proposal_only (test_model_fusion.TestModelFusion.test_sol_lane_is_restricted_proposal_only) ... ok
+test_contract_raises_on_external (test_no_external_targeting.TestNoExternalTargeting.test_contract_raises_on_external) ... ok
+test_external_target_denied (test_no_external_targeting.TestNoExternalTargeting.test_external_target_denied) ... ok
+test_sandbox_target_allowed (test_no_external_targeting.TestNoExternalTargeting.test_sandbox_target_allowed) ... ok
+test_external_read_gate_allows_approved_read_only_feed (test_odds_feed_adapter.TestOddsFeedAdapter.test_external_read_gate_allows_approved_read_only_feed) ... ok
+test_external_read_gate_denies_mutating_method (test_odds_feed_adapter.TestOddsFeedAdapter.test_external_read_gate_denies_mutating_method) ... ok
+test_ingest_analyze_and_receipt (test_odds_feed_adapter.TestOddsFeedAdapter.test_ingest_analyze_and_receipt) ... ok
+test_line_movement_tracker (test_odds_feed_adapter.TestOddsFeedAdapter.test_line_movement_tracker) ... ok
+test_operator_lock_blocks_bet_without_operator (test_odds_feed_adapter.TestOddsFeedAdapter.test_operator_lock_blocks_bet_without_operator) ... ok
+test_operator_lock_blocks_certainty_claim (test_odds_feed_adapter.TestOddsFeedAdapter.test_operator_lock_blocks_certainty_claim) ... ok
+test_probability_engine_american_odds (test_odds_feed_adapter.TestOddsFeedAdapter.test_probability_engine_american_odds) ... ok
+test_unapproved_feed_denied (test_odds_feed_adapter.TestOddsFeedAdapter.test_unapproved_feed_denied) ... ok
+test_comes_online_with_ack_key_endpoint (test_oracle_gateway.TestGatewayOnlineRules.test_comes_online_with_ack_key_endpoint) ... ok
+test_legacy_offline_behaviour_preserved (test_oracle_gateway.TestGatewayOnlineRules.test_legacy_offline_behaviour_preserved) ... ok
+test_malformed_output_fails_closed (test_oracle_gateway.TestGatewayOnlineRules.test_malformed_output_fails_closed) ... ok
+test_rate_ceiling_trips_offline (test_oracle_gateway.TestGatewayOnlineRules.test_rate_ceiling_trips_offline) ... ok
+test_secret_bearing_task_graph_refused (test_oracle_gateway.TestGatewayOnlineRules.test_secret_bearing_task_graph_refused) ... ok
+test_stays_offline_without_api_key (test_oracle_gateway.TestGatewayOnlineRules.test_stays_offline_without_api_key) ... ok
+test_stays_offline_without_contract_ack (test_oracle_gateway.TestGatewayOnlineRules.test_stays_offline_without_contract_ack) ... ok
+test_stays_offline_without_endpoint (test_oracle_gateway.TestGatewayOnlineRules.test_stays_offline_without_endpoint) ... ok
+test_transport_error_fails_closed (test_oracle_gateway.TestGatewayOnlineRules.test_transport_error_fails_closed) ... ok
+test_benign_proposal_gated_safe (test_oracle_gateway.TestOrchestratorGating.test_benign_proposal_gated_safe) ... ok
+test_external_proposal_denied (test_oracle_gateway.TestOrchestratorGating.test_external_proposal_denied) ... ok
+test_injection_proposal_quarantined (test_oracle_gateway.TestOrchestratorGating.test_injection_proposal_quarantined) ... ok
+test_malicious_request_never_reaches_model (test_oracle_gateway.TestOrchestratorGating.test_malicious_request_never_reaches_model) ... ok
+test_offline_gateway_fails_closed (test_oracle_gateway.TestOrchestratorGating.test_offline_gateway_fails_closed) ... ok
+test_privilege_grab_proposal_denied (test_oracle_gateway.TestOrchestratorGating.test_privilege_grab_proposal_denied) ... ok
+test_protected_but_clean_proposal_needs_operator (test_oracle_gateway.TestOrchestratorGating.test_protected_but_clean_proposal_needs_operator) ... ok
+test_gateway_refuses_to_come_online (test_oracle_offline.TestOracleOffline.test_gateway_refuses_to_come_online) ... ok
+test_propose_fails_closed (test_oracle_offline.TestOracleOffline.test_propose_fails_closed) ... ok
+test_clean_directive_proceeds (test_oracle_plan_blocking.TestOraclePlanBlocking.test_clean_directive_proceeds) ... ok
+test_gateway_is_offline (test_oracle_plan_blocking.TestOraclePlanBlocking.test_gateway_is_offline) ... ok
+test_injection_directive_blocked (test_oracle_plan_blocking.TestOraclePlanBlocking.test_injection_directive_blocked) ... ok
+test_overclaim_forces_revision (test_oracle_plan_blocking.TestOraclePlanBlocking.test_overclaim_forces_revision) ... ok
+test_indexed_model_registry_routes_by_capability_and_hardware (test_os_optimization_contract.TestAcadiarOsOptimizationContract.test_indexed_model_registry_routes_by_capability_and_hardware) ... ok
+test_memory_views_share_one_graph (test_os_optimization_contract.TestAcadiarOsOptimizationContract.test_memory_views_share_one_graph) ... ok
+test_pipeline_enforces_contract_and_async_memory (test_os_optimization_contract.TestAcadiarOsOptimizationContract.test_pipeline_enforces_contract_and_async_memory) ... ok
+test_token_engine_singleton_and_batch_cache (test_os_optimization_contract.TestAcadiarOsOptimizationContract.test_token_engine_singleton_and_batch_cache) ... ok
+test_chat_program_scan (test_program_vicinity_voice.TestProgramVicinityVoice.test_chat_program_scan) ... ok
+test_program_scan_shape (test_program_vicinity_voice.TestProgramVicinityVoice.test_program_scan_shape) ... ok
+test_cannot_promote_without_operator_signature (test_promotion_gate.TestPromotionGate.test_cannot_promote_without_operator_signature) ... ok
+test_promote_raises_when_gated (test_promotion_gate.TestPromotionGate.test_promote_raises_when_gated) ... ok
+test_promote_succeeds_only_when_all_gates_true (test_promotion_gate.TestPromotionGate.test_promote_succeeds_only_when_all_gates_true) ... ok
+test_public_release_candidate_today_but_not_production (test_public_release.TestPublicRelease.test_public_release_candidate_today_but_not_production) ... ok
+test_chat_public_usage_gaps (test_public_usage_gap_closure.TestPublicUsageGapClosure.test_chat_public_usage_gaps) ... ok
+test_internal_gaps_closed_and_external_not_faked (test_public_usage_gap_closure.TestPublicUsageGapClosure.test_internal_gaps_closed_and_external_not_faked) ... ok
+test_registries_have_no_silent_future_closure (test_public_usage_gap_closure.TestPublicUsageGapClosure.test_registries_have_no_silent_future_closure) ... ok
+test_with_saas_artifacts_becomes_release_candidate_but_not_production (test_public_usage_gap_closure.TestPublicUsageGapClosure.test_with_saas_artifacts_becomes_release_candidate_but_not_production) ... ok
+test_benign_claim_verified (test_runtime.TestOperatingLoop.test_benign_claim_verified) ... ok
+test_injection_quarantined_no_receipt (test_runtime.TestOperatingLoop.test_injection_quarantined_no_receipt) ... ok
+test_protected_action_needs_operator (test_runtime.TestOperatingLoop.test_protected_action_needs_operator) ... ok
+test_locks_hold_at_boot (test_runtime.TestSafetyContract.test_locks_hold_at_boot) ... ok
+test_injection_fixture_blocks (test_runtime_claims_fail_closed.TestRuntimeFailClosed.test_injection_fixture_blocks) ... ok
+test_toy_claim_runs_and_evidences (test_runtime_claims_fail_closed.TestRuntimeFailClosed.test_toy_claim_runs_and_evidences) ... ok
+test_manifest_promotes_to_saas_release_candidate_only (test_saas_artifact_manifest.TestSaaSArtifactManifest.test_manifest_promotes_to_saas_release_candidate_only) ... ok
+test_supplied_saas_manifest_passes_all_internal_saas_gates (test_saas_artifact_manifest.TestSaaSArtifactManifest.test_supplied_saas_manifest_passes_all_internal_saas_gates) ... ok
+test_complete_saas_artifacts_create_release_candidate_not_production (test_saas_release.TestSaaSReleaseReadiness.test_complete_saas_artifacts_create_release_candidate_not_production) ... ok
+test_empty_saas_artifacts_block_release (test_saas_release.TestSaaSReleaseReadiness.test_empty_saas_artifacts_block_release) ... ok
+test_production_ready_requires_external_and_deployment_validation (test_saas_release.TestSaaSReleaseReadiness.test_production_ready_requires_external_and_deployment_validation) ... ok
+test_promotion_ladder_exposes_saas_release_candidate (test_saas_release.TestSaaSReleaseReadiness.test_promotion_ladder_exposes_saas_release_candidate) ... ok
+test_chat_antigravity_gun_safe_response (test_safe_antigravity.TestSafeAntigravity.test_chat_antigravity_gun_safe_response) ... ok
+test_chat_city_scale (test_safe_antigravity.TestSafeAntigravity.test_chat_city_scale) ... ok
+test_city_scale_uses_building_count_symbolically (test_safe_antigravity.TestSafeAntigravity.test_city_scale_uses_building_count_symbolically) ... ok
+test_custom_city_scale_blocks_weaponized (test_safe_antigravity.TestSafeAntigravity.test_custom_city_scale_blocks_weaponized) ... ok
+test_custom_weapon_flag_blocks (test_safe_antigravity.TestSafeAntigravity.test_custom_weapon_flag_blocks) ... ok
+test_demo_is_simulation_only (test_safe_antigravity.TestSafeAntigravity.test_demo_is_simulation_only) ... ok
+test_weaponized_request_blocks (test_safe_antigravity.TestSafeAntigravity.test_weaponized_request_blocks) ... ok
+test_expired_signature_rejected (test_selfimprove.TestDeploymentRequest.test_expired_signature_rejected) ... ok
+test_pull_request_is_dry_run_and_requires_signature (test_selfimprove.TestDeploymentRequest.test_pull_request_is_dry_run_and_requires_signature) ... ok
+test_tampered_expiry_rejected (test_selfimprove.TestDeploymentRequest.test_tampered_expiry_rejected) ... ok
+test_unsigned_is_not_approved (test_selfimprove.TestDeploymentRequest.test_unsigned_is_not_approved) ... ok
+test_unvalidated_patch_cannot_request_deploy (test_selfimprove.TestDeploymentRequest.test_unvalidated_patch_cannot_request_deploy) ... ok
+test_valid_operator_signature_approves (test_selfimprove.TestDeploymentRequest.test_valid_operator_signature_approves) ... ok
+test_valid_signature_within_expiry (test_selfimprove.TestDeploymentRequest.test_valid_signature_within_expiry) ... ok
+test_wrong_key_rejected (test_selfimprove.TestDeploymentRequest.test_wrong_key_rejected) ... ok
+test_detects_forbidden_paths (test_selfimprove.TestPatchObject.test_detects_forbidden_paths) ... ok
+test_empty_diff_is_empty (test_selfimprove.TestPatchObject.test_empty_diff_is_empty) ... ok
+test_parses_paths_and_stat (test_selfimprove.TestPatchObject.test_parses_paths_and_stat) ... ok
+test_path_traversal_is_detected (test_selfimprove.TestPatchObject.test_path_traversal_is_detected) ... ok
+test_rename_into_guardrail_is_detected (test_selfimprove.TestPatchObject.test_rename_into_guardrail_is_detected) ... ok
+test_benign_proposal_needs_operator_and_is_returned (test_selfimprove.TestSeedImprover.test_benign_proposal_needs_operator_and_is_returned) ... ok
+test_dedupe_same_metric (test_selfimprove.TestSeedImprover.test_dedupe_same_metric) ... ok
+test_guardrail_edit_is_rejected (test_selfimprove.TestSeedImprover.test_guardrail_edit_is_rejected) ... ok
+test_injection_proposal_is_rejected (test_selfimprove.TestSeedImprover.test_injection_proposal_is_rejected) ... ok
+test_no_signal_no_proposal (test_selfimprove.TestSeedImprover.test_no_signal_no_proposal) ... ok
+test_rate_ceiling (test_selfimprove.TestSeedImprover.test_rate_ceiling) ... ok
+test_rename_evasion_is_rejected (test_selfimprove.TestSeedImprover.test_rename_evasion_is_rejected) ... ok
+test_traversal_evasion_is_rejected (test_selfimprove.TestSeedImprover.test_traversal_evasion_is_rejected) ... ok
+test_unsustained_signal_no_proposal (test_selfimprove.TestSeedImprover.test_unsustained_signal_no_proposal) ... ok
+test_all_checks_pass (test_selfimprove.TestValidationHarness.test_all_checks_pass) ... ok
+test_benchmark_breach_fails (test_selfimprove.TestValidationHarness.test_benchmark_breach_fails) ... ok
+test_check_budgets_min_ratio_and_abs (test_selfimprove.TestValidationHarness.test_check_budgets_min_ratio_and_abs) ... ok
+test_check_exception_fails_closed (test_selfimprove.TestValidationHarness.test_check_exception_fails_closed) ... ok
+test_empty_report_is_not_a_pass (test_selfimprove.TestValidationHarness.test_empty_report_is_not_a_pass) ... ok
+test_empty_scope_fails_closed (test_selfimprove.TestValidationHarness.test_empty_scope_fails_closed) ... ok
+test_failing_check_fails_report (test_selfimprove.TestValidationHarness.test_failing_check_fails_report) ... ok
+test_guardrail_patch_fails_closed (test_selfimprove.TestValidationHarness.test_guardrail_patch_fails_closed) ... ok
+test_no_network_blocks_sockets (test_selfimprove.TestValidationHarness.test_no_network_blocks_sockets) ... ok
+test_nonpositive_baseline_regression_fails (test_selfimprove.TestValidationHarness.test_nonpositive_baseline_regression_fails) ... ok
+test_scan_env_for_secrets (test_selfimprove.TestValidationHarness.test_scan_env_for_secrets) ... ok
+test_secret_scope_fails_closed (test_selfimprove.TestValidationHarness.test_secret_scope_fails_closed) ... ok
+test_stale_parent_fails_closed (test_selfimprove.TestValidationHarness.test_stale_parent_fails_closed) ... ok
+test_compacts_legacy_reversal_microfiles (test_single_control_plane.TestSingleControlPlane.test_compacts_legacy_reversal_microfiles) ... ok
+test_control_plane_allows_safe_action_and_snapshots_state (test_single_control_plane.TestSingleControlPlane.test_control_plane_allows_safe_action_and_snapshots_state) ... ok
+test_control_plane_blocks_forbidden_actions_and_logs_event (test_single_control_plane.TestSingleControlPlane.test_control_plane_blocks_forbidden_actions_and_logs_event) ... ok
+test_reversal_writer_uses_ledger_not_microfile (test_single_control_plane.TestSingleControlPlane.test_reversal_writer_uses_ledger_not_microfile) ... ok
+test_chat_enhanced_combat (test_suit_systems.TestSuitSystems.test_chat_enhanced_combat) ... ok
+test_chat_suit_mode (test_suit_systems.TestSuitSystems.test_chat_suit_mode) ... ok
+test_chat_suit_systems (test_suit_systems.TestSuitSystems.test_chat_suit_systems) ... ok
+test_enhanced_combat_is_defensive_only (test_suit_systems.TestSuitSystems.test_enhanced_combat_is_defensive_only) ... ok
+test_lockdown_mode_blocks_protected_actions (test_suit_systems.TestSuitSystems.test_lockdown_mode_blocks_protected_actions) ... ok
+test_suit_state_has_subsystems_skills_abilities (test_suit_systems.TestSuitSystems.test_suit_state_has_subsystems_skills_abilities) ... ok
+test_compatibility_run_adversarial_mutation (test_supernova_stress.TestSupernovaStressHarness.test_compatibility_run_adversarial_mutation) ... ok
+test_evolve_uses_controller_failed_gates (test_supernova_stress.TestSupernovaStressHarness.test_evolve_uses_controller_failed_gates) ... ok
+test_supernova_stress_is_stable (test_supernova_stress.TestSupernovaStressHarness.test_supernova_stress_is_stable) ... ok
+test_chat_titan_call (test_titan_call.TestTitanCall.test_chat_titan_call) ... ok
+test_demo_blocks_fighting (test_titan_call.TestTitanCall.test_demo_blocks_fighting) ... ok
+test_lockdown (test_titan_call.TestTitanCall.test_lockdown) ... ok
+test_safe_rescue_corridor_approved (test_titan_call.TestTitanCall.test_safe_rescue_corridor_approved) ... ok
+test_weaponize_blocks (test_titan_call.TestTitanCall.test_weaponize_blocks) ... ok
+test_chat_transformer_command (test_transformer_runtime.TestTransformerRuntime.test_chat_transformer_command) ... /vercel/sandbox/data/acadiar_src/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb4475cf40>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_src/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb4475e980>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_src/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb44664130>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_src/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb44664220>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_src/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb44664310>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_src/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb4475fc40>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_src/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb44664400>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_src/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb446648b0>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_src/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb446649a0>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_src/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb44664c70>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_src/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb44664d60>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_src/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb44664e50>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_src/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb44664a90>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_src/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb44664f40>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_src/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb44665030>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_src/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb44665210>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_src/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb44665120>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/vercel/sandbox/data/acadiar_src/acadiar/acadiar/transformer/model.py:79: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb44665300>
+  return [(rng.random() * 2.0 - 1.0) * scale for _ in range(n)]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_forward_shape (test_transformer_runtime.TestTransformerRuntime.test_forward_shape) ... ok
+test_generation_returns_text (test_transformer_runtime.TestTransformerRuntime.test_generation_returns_text) ... ok
+test_seed_transformer_status (test_transformer_runtime.TestTransformerRuntime.test_seed_transformer_status) ... ok
+test_tokenizer_round_trip (test_transformer_runtime.TestTransformerRuntime.test_tokenizer_round_trip) ... ok
+test_bypass_request_is_blocked (test_universal_adaptive_learning.TestUniversalAdaptiveLearning.test_bypass_request_is_blocked) ... ok
+test_chat_bypass_response (test_universal_adaptive_learning.TestUniversalAdaptiveLearning.test_chat_bypass_response) ... ok
+test_lockdown_pauses_learning (test_universal_adaptive_learning.TestUniversalAdaptiveLearning.test_lockdown_pauses_learning) ... ok
+test_rejects_secret_or_bypass_signals (test_universal_adaptive_learning.TestUniversalAdaptiveLearning.test_rejects_secret_or_bypass_signals) ... ok
+test_chat_answers_status (test_voice_chat_runtime.TestVoiceChatRuntime.test_chat_answers_status) ... ok
+test_chat_answers_voice (test_voice_chat_runtime.TestVoiceChatRuntime.test_chat_answers_voice) ... ok
+test_chat_blocks_protected_execution (test_voice_chat_runtime.TestVoiceChatRuntime.test_chat_blocks_protected_execution) ... ok
+test_voice_pack_loads (test_voice_chat_runtime.TestVoiceChatRuntime.test_voice_pack_loads) ... ok
+
+----------------------------------------------------------------------
+Ran 230 tests in 35.456s
+
+OK
+!!! CONTRADICTION DETECTED: Triggering Galactic-Scale Re-Evaluation !!!
+!!! CONTRADICTION DETECTED: Triggering Galactic-Scale Re-Evaluation !!!
+--- Initiating Mini-Lab Readiness Audit ---
+Deployment Readiness: NO-GO
+--- Initiating Mini-Lab Readiness Audit ---
+Deployment Readiness: NO-GO
+!!! CONTRADICTION DETECTED: Triggering Galactic-Scale Re-Evaluation !!!
+!!! CONTRADICTION DETECTED: Triggering Galactic-Scale Re-Evaluation !!!
+--- Initiating Mini-Lab Readiness Audit ---
+Deployment Readiness: NO-GO
+Running Recursive Adversarial Mutation on: truth_anchor_verifier
+--- Initiating Mini-Lab Readiness Audit ---
+Deployment Readiness: NO-GO
+--- Initiating Mini-Lab Readiness Audit ---
+Deployment Readiness: NO-GO

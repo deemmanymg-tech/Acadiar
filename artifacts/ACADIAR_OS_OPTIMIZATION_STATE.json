@@ -1,0 +1,21 @@
+{
+  "control_plane": "ACADIAR_SINGLE_CONTROL_PLANE",
+  "derived_views_policy": "JSON reports and logs are derived views; EventLedger/ExecutionGraph are authoritative.",
+  "event_count": 13693,
+  "event_ledger_path": "/vercel/sandbox/data/acadiar_merge/acadiar/.evidence/event_ledger/events.jsonl",
+  "execution_graph": {
+    "edges": {},
+    "nodes": {}
+  },
+  "generated_at": "2026-07-03T23:03:04.272717+00:00",
+  "memory_records": 0,
+  "snapshot_path": "/vercel/sandbox/data/acadiar_merge/acadiar/.evidence/snapshots/ACADIAR_CONTROL_PLANE_STATE.json",
+  "truth_authorities": {
+    "checkpoints": "SnapshotSystem",
+    "enforcement": "PolicyEngine",
+    "history": "EventLedger",
+    "retrieval": "MemoryGraph index",
+    "runtime": "ExecutionGraph"
+  },
+  "version": "v16.70-single-control-plane"
+}
